@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-D46A9F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maissa-hamdi-04a75a390)
 [![Email](https://img.shields.io/badge/Email-C2185B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maissahamdi047@gmail.com)
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=17&duration=3000&pause=1000&color=D46A9F&center=true&vCenter=true&width=700&lines=Final-year+Network+Security+%26+Information+Systems+student;Actively+looking+for+an+internship+(PFE+2026-2027)" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=17&duration=3000&pause=1000&color=D46A9F&center=true&vCenter=true&width=700&lines=Final-year+Cybersecurity+Engineering+student+at+Tek-Up;Interested+in+DevSecOps%2C+SOC%2C+Network+and+Cloud+Security;Seeking+a+PFE+internship+for+2026-2027" />
 
 </div>
 
@@ -15,13 +15,13 @@
 
 ## About
 
-Final-year Network Security & Information Systems student at Tek-Up University, Tunisia. I've built hands-on, production-grade experience across the three pillars of a modern security team instead of narrowing too early:
+Final-year cybersecurity engineering student at **Tek-Up University, Tunisia**, specializing in computer systems and network security. My academic and hands-on projects explore defensive security, network architecture, security automation, and application development. I am continuing to build practical experience across these areas and am seeking a **PFE internship for 2026–2027**.
 
-- **DevSecOps** — designed and hardened a CI/CD pipeline (SAST, secret scanning, SCA, container scanning) for a production e-commerce platform
-- **SOC / Blue Team** — deployed a full open-source SOC stack and validated it end-to-end with real attack simulations (Nmap recon, SSH brute-force via Hydra)
-- **Network Security** — designed and secured a bank's infrastructure (segmentation, hardening, high availability) during a hands-on internship at BIAT
+- **DevSecOps** — implemented security checks in a CI/CD workflow for an e-commerce project, including SAST, secret scanning, dependency checks, and container scanning.
+- **SOC / Blue Team** — integrated an open-source monitoring and incident-handling lab and validated alert flow using controlled simulations.
+- **Network Security** — designed and tested segmented, redundant network configurations in academic and internship settings.
 
-📚 In active training: **RHCSA** · **AWS SAA-C03** · **ISO 27001 Foundation**
+📚 In active training: **RHCSA** · **AWS SAA-C03** · **ISO 27001 Foundation**  
 🗣️ Arabic (native) · French (B2) · English (B2)
 
 ---
@@ -42,111 +42,123 @@ Final-year Network Security & Information Systems student at Tek-Up University, 
 
 ## Featured Projects
 
-### 🛒 King Shopping — Secured E-commerce Platform
+### 🛒 King Shopping — Security-Integrated E-commerce Platform
 `In Progress`
 
-Full-stack e-commerce platform with security integrated into every stage of the delivery pipeline. Designed and hardened a CI/CD pipeline on GitHub Actions (self-hosted runner) integrating SAST (Semgrep), secret scanning (Gitleaks), SCA (OWASP Dependency-Check), and container scanning (Trivy) on every push. Full backend test suite; hardened Docker multi-stage builds to shrink the production image's attack surface.
+Full-stack e-commerce project with security checks incorporated into its delivery workflow. The GitHub Actions pipeline uses a self-hosted runner and integrates SAST, secret scanning, dependency analysis, and container scanning. The application and pipeline are still in progress.
 
 **Stack:** Spring Boot · Next.js · FastAPI · MySQL · Docker · GitHub Actions · Trivy · Semgrep · Gitleaks
 
+### 🐍 PyHunter — Host and Network Artifact Triage
 
-### 🛡️ Open-Source SOC Lab — pfSense · Wazuh · Suricata · TheHive · Shuffle
+Python CLI for analyzing PCAP/PCAPNG, authentication logs, and Windows EVTX/XML data. YAML-driven rules identify patterns such as port scans, authentication brute-force activity, and suspicious DNS; reports include JSON/HTML output, ATT&CK mapping, and optional VirusTotal enrichment with cache/offline options.
 
-Deployed a full open-source Security Operations Center in a segmented WAN/LAN/DMZ environment, covering the complete **Monitor → Detect → Analyze → Respond** cycle. Validated with real attack simulations — Nmap reconnaissance and SSH brute-force via Hydra — traced end-to-end from detection through alerting and case management.
+**Stack:** Python · Scapy · YAML · VirusTotal API · pytest  
+[Repository](https://github.com/maissahamdi047-sys/PyHunter)
 
-**Stack:** pfSense · Suricata · Wazuh · TheHive · Shuffle · Kali Linux · VMware
-📹 [Watch demo](https://github.com/maissahamdi047-sys/SOC/releases/tag/v1.1.1/soc.mp4)
+### 🛡️ Open-Source SOC Lab — Detection and Incident Workflow
 
-### 🦠 AsyncRAT — Malware Analysis
+Academic SOC lab using segmented WAN/LAN/DMZ zones to connect pfSense/Suricata, Wazuh, Shuffle, and TheHive. Controlled attack simulations were used to validate alert forwarding and case handling across the Monitor → Detect → Analyze → Respond workflow.
 
-Static, dynamic, and automated analysis of a live AsyncRAT sample: sandbox detonation (VirusTotal, ANY.RUN, Hybrid Analysis, MetaDefender), static analysis of the packed PE binary (Detect-It-Easy, FLOSS), and local dynamic analysis confirming process hollowing and Startup-folder persistence. Full MITRE ATT&CK mapping and detection recommendations.
+**Stack:** pfSense · Suricata · Wazuh · TheHive · Shuffle · Kali Linux · VMware  
+[Repository](https://github.com/maissahamdi047-sys/SOC) · [Watch demo](https://github.com/maissahamdi047-sys/SOC/releases/download/v1.1.1/soc.mp4)
 
-**Stack:** VirusTotal · ANY.RUN · Hybrid Analysis · Process Hacker · Process Monitor · FLOSS
-📹 [Watch demo]( https://github.com/maissahamdi047-sys/AsyncRAT/releases/tag/v1.1.2/analyse.dynamique.mp4)
+### 🦠 AsyncRAT — Malware Analysis Case Study
 
-### 🖥️ GOAD Lab — Active Directory Pentesting
+Academic static and dynamic analysis of a sample in isolated lab conditions. The report documents sandbox observations, PE and string analysis, behavioral findings, ATT&CK mapping, and defensive detection recommendations.
 
-Hands-on Active Directory penetration testing lab built on GOAD (Game Of Active Directory): enumeration, lateral movement, and privilege escalation techniques (Kerberoasting, ACL abuse, pass-the-hash) practiced against a deliberately vulnerable multi-domain environment.
+**Stack:** VirusTotal · ANY.RUN · Hybrid Analysis · Detect It Easy · FLOSS · Process Hacker · Process Monitor  
+[Repository](https://github.com/maissahamdi047-sys/AsyncRAT) · [Watch demo](https://github.com/maissahamdi047-sys/AsyncRAT/releases/download/v1.1.2/analyse.dynamique.mp4)
 
-**Stack:** Active Directory · BloodHound · Impacket · Kali Linux
+### 🖥️ GOAD Lab — Active Directory Security Assessment
 
+Authorized, isolated GOAD environment used to study Active Directory enumeration, authentication weaknesses, attack-path analysis, and privilege escalation. The project includes a written assessment and remediation recommendations; it is a lab exercise, not a production assessment.
 
-### 🌐 Enterprise Network Architecture — VPN-MPLS · Redundant LAN · Monitoring
+**Stack:** Active Directory · BloodHound · Impacket · Kali Linux  
+[Repository](https://github.com/maissahamdi047-sys/GOAD_Lab)
 
-End-to-end enterprise network design in GNS3: an IP/MPLS backbone with VRF and MP-BGP for multi-site interconnection, a fully redundant LAN (HSRP, EtherChannel, OSPF), and centralized supervision via AAA/RADIUS and SNMPv3.
+### 🌐 Enterprise Network Architecture — VPN-MPLS and Redundant LAN
 
-**Stack:** GNS3 · Cisco IOS · MPLS · OSPF · Zabbix · VMware
+GNS3-based academic design for a headquarters and branch network. It documents MPLS/VRF and MP-BGP connectivity, a redundant LAN using HSRP/EtherChannel/OSPF, and centralized monitoring and access controls.
 
+**Stack:** GNS3 · Cisco IOS · MPLS · OSPF · Zabbix · VMware  
+[Repository](https://github.com/maissahamdi047-sys/Network-Architecture-and-Security)
+
+### 🏗️ High-Availability Hosting Platform — Two-Node Lab
+
+Two-VM hosting platform demonstrating load balancing and failover for HelpDesk and NeoBoutique applications. The lab combines HAProxy/Keepalived, PostgreSQL replication and failover, Redis Sentinel, and Prometheus/Grafana monitoring; its README documents deployment and known limitations.
+
+**Stack:** Docker Compose · Flask · HAProxy · Keepalived · PostgreSQL · Redis Sentinel · Prometheus · Grafana  
+[Repository](https://github.com/maissahamdi047-sys/Plateforme-hebergement-HA)
 
 ### 🔍 OWASP Top 10 (2021) Assessment — Juice Shop
 
-Full vulnerability assessment against the OWASP Top 10 using the intentionally vulnerable Juice Shop application: attack vector per vulnerability class, proof-of-exploitation, business impact, and remediation recommendations.
+Security assessment report for the intentionally vulnerable OWASP Juice Shop training application. The report covers vulnerability classes, evidence, impact, and remediation recommendations in an authorized educational context.
 
-**Stack:** Burp Suite · Kali Linux · Hashcat · OWASP
-📹 [Watch demo](https://github.com/maissahamdi047-sys/juice_shop/releases/download/v1.5/Enregistrement.de.l.ecran.2026-03-10.060319.mp4)
+**Stack:** Burp Suite · Kali Linux · OWASP  
+[Repository](https://github.com/maissahamdi047-sys/Juice_shop) · [Watch demo](https://github.com/maissahamdi047-sys/Juice_shop/releases/download/v1.5/Enregistrement.de.l.ecran.2026-03-10.060319.mp4)
 
+### 🔐 Recon — Facial Recognition Access-Control Prototype
 
-### 🔐 Recon — Facial Recognition Security System
+Python desktop prototype combining LBPH facial recognition, low-light image enhancement, encrypted local data, and access-log integrity features. This is an academic prototype; biometric processing requires careful consent, data-protection, and deployment review.
 
-Biometric access control system: facial recognition (LBPH), low-light detection, AES-256 encryption of stored images and database, LSB digital watermarking of access logs for tamper-evidence, GDPR-compliant design.
-
-**Stack:** Python · OpenCV · LBPH · Cryptography · AES-256 · Tkinter
-
+**Stack:** Python · OpenCV · LBPH · Cryptography · Tkinter  
+[Repository](https://github.com/maissahamdi047-sys/Biometrics)
 
 ### 🦷 Dental Clinic Management System
 
-Full-stack medical practice platform: patients, scheduling, invoicing, PDF reports, Stripe payments.
+Symfony web application for clinic workflows including patient records, appointment scheduling, invoicing, PDF documents, and Stripe payment integration.
 
-**Stack:** Symfony · PHP · MySQL · Stripe · DomPDF
-📹 [Watch demo](https://github.com/maissahamdi047-sys/cabinet-dentaire/releases/download/v1.2/Enregistrement.2026-06-18.212640.mp4)
+**Stack:** Symfony · PHP · MySQL · Stripe · DomPDF  
+[Repository](https://github.com/maissahamdi047-sys/Dental-Clinic) · [Watch demo](https://github.com/maissahamdi047-sys/Dental-Clinic/releases/download/v1.2/Enregistrement.2026-06-18.212640.mp4)
 
 ### 🌍 Tunisco — Tourism Platform
 
-Tunisia tourism platform with an interactive map and booking flow.
+Tourism website prototype for Tunisia featuring an interactive map and a booking flow.
 
-**Stack:** HTML5 · CSS3 · JavaScript
-🖼️[ View Screenshot](https://github.com/maissahamdi047-sys/TUNISCO/releases/download/v1.3/1777157875891.jpg)
+**Stack:** HTML5 · CSS3 · JavaScript  
+[View screenshot](https://github.com/maissahamdi047-sys/TUNISCO/releases/download/v1.3/1777157875891.jpg)
 
 ### 🤖 Mars AI Assistant
 
-Multi-model chatbot (Groq & Gemini) with voice input and file upload.
+Streamlit chatbot project with separate Groq and Gemini interfaces; one interface also provides voice input and document uploads.
 
-**Stack:** Python · Streamlit · Groq · Gemini
-📹 [Watch demo](https://github.com/maissahamdi047-sys/chatbot/releases/download/v1.4/1750979190287.jpg)
+**Stack:** Python · Streamlit · Groq · Gemini  
+[Repository](https://github.com/maissahamdi047-sys/chatbot) · [View screenshot](https://github.com/maissahamdi047-sys/chatbot/releases/download/v1.4/1750979190287.jpg)
 
 ### 🎮 Hangman Game
 
-Graphical Hangman implementation with a full JavaFX interface.
+JavaFX Hangman game packaged as a Maven project, with interactive guessing and visual updates for incorrect guesses.
 
-**Stack:** Java · JavaFX · Maven
-🖼️ [View Screenshot]( https://github.com/maissahamdi047-sys/Hangman_Game/releases/tag/v1.1.2/1782061350363.jpg)
+**Stack:** Java · JavaFX · Maven  
+[Repository](https://github.com/maissahamdi047-sys/Hangman_Game) · [View screenshot](https://github.com/maissahamdi047-sys/Hangman_Game/releases/download/v1.1.3/1782061350363.jpg)
 
 ### 🔐 Educational Ransomware Simulation
-⚠️ Strictly academic, isolated environment only
+⚠️ Academic demonstration for an isolated environment only.
 
-Simulated attack chain (encryption, C2 server, decryption) built to study attacker mechanics for detection and response purposes.
+A controlled simulation intended to support learning about defensive detection and response. Do not execute it outside a disposable, isolated lab.
 
-**Stack:** Python · Flask · Cryptography
-📹 [Watch demo](https://github.com/maissahamdi047-sys/Ransomware/releases/download/v1.0/Scenario.mp4)
+**Stack:** Python · Flask · Cryptography  
+[Watch demo](https://github.com/maissahamdi047-sys/Ransomware/releases/download/v1.0/Scenario.mp4)
 
 ---
 
 ## Experience
 
-**Network Architecture Design Intern, Banking Infrastructure**
+**Network Architecture Design Intern, Banking Infrastructure**  
 **BIAT Innovation & Technology** · Jul. 2025 – Present · La Goulette, Tunisia · Hybrid
 
-Designed and secured a complete bank network infrastructure using the Collapsed Core approach:
-- **Segmentation** — isolated critical services with VLANs
-- **Hardening** — implemented ACLs and traffic filtering policies
-- **Secure routing** — configured OSPF and BGP for inter-site connectivity
-- **High availability** — deployed HSRP, EtherChannel, and Spanning Tree
-- **Centralized services** — rolled out DHCP across the infrastructure
+Contributed to network architecture and security work using a Collapsed Core approach:
+- **Segmentation** — VLAN-based separation of services.
+- **Hardening** — ACLs and traffic-filtering policies.
+- **Routing** — OSPF and BGP configuration for inter-site connectivity.
+- **Availability** — HSRP, EtherChannel, and Spanning Tree configuration.
+- **Network services** — DHCP deployment.
 
-**DevSecOps Intern — King Shopping**
+**DevSecOps Intern — King Shopping**  
 **Tek-Up University** · 2026
 
-Internship built around delivering a secured e-commerce platform end-to-end, with security integrated across the delivery lifecycle. *(Full technical breakdown under Featured Projects above.)*
+Internship project focused on a secured e-commerce platform and security checks across its delivery workflow. The project remains in progress.
 
 ---
 
@@ -173,7 +185,7 @@ Internship built around delivering a secured e-commerce platform end-to-end, wit
 
 ## Get In Touch
 
-Actively looking for a **DevSecOps, SOC, or Network Security internship** (PFE 2026–2027). If any of the work above is a fit for your team, let's talk.
+I am looking for a **DevSecOps, SOC, or Network Security PFE internship for 2026–2027**. I would be glad to discuss how my academic and project experience could support your team.
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-D46A9F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maissa-hamdi-04a75a390) [![Email](https://img.shields.io/badge/Send_an_Email-C2185B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maissahamdi047@gmail.com)
 
