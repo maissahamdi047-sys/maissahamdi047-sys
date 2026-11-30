@@ -1,8 +1,12 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=180&section=header&text=Maissa%20Hamdi&fontSize=45&fontColor=ffffff&fontAlignY=42&animation=fadeIn" alt="Bannière Maissa Hamdi" width="100%" />
+
 # Maissa Hamdi
 
 **Cybersécurité | DevSecOps | Cloud Security | Intelligence artificielle & Machine Learning**
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=17&duration=3000&pause=1000&color=D46A9F&center=true&vCenter=true&width=720&lines=Sécurité+des+réseaux+et+des+systèmes;SOC+%7C+Blue+Team+%7C+DevSecOps;Cloud+Security+%7C+Python+%7C+IA+%26+ML" alt="Texte animé : sécurité, SOC, DevSecOps et IA" />
 
 Étudiante ingénieure en Sécurité des réseaux et systèmes d'information · TEK-UP University · Tunisie
 
@@ -66,7 +70,7 @@ Je suis à la recherche d'un stage PFE ou d'une opportunité en cybersécurité,
 | [Architecture réseau](https://github.com/maissahamdi047-sys/Network-Architecture-and-Security) | Réseaux / Supervision | Backbone MPLS/VRF, LAN redondant et supervision Zabbix dans GNS3. |
 | [OWASP Juice Shop](https://github.com/maissahamdi047-sys/Juice_shop) | Sécurité applicative | Rapport de pentest couvrant les catégories OWASP Top 10 2021. |
 | [Recon — Biométrie](https://github.com/maissahamdi047-sys/Biometrics) | Python / Biométrie | Application Tkinter de reconnaissance faciale avec journalisation et mesures de sécurité. |
-| [Mars AI Assistant](https://github.com/maissahamdi047-sys/chatbot) | IA / Streamlit | Interfaces conversationales utilisant Groq et Google Gemini. |
+| [Mars AI Assistant](https://github.com/maissahamdi047-sys/chatbot) | IA / Streamlit | Interfaces conversationnelles utilisant Groq et Google Gemini. |
 | [Dental Clinic](https://github.com/maissahamdi047-sys/Dental-Clinic) | Symfony / PHP | Gestion administrative de cabinet avec Symfony et Doctrine. |
 
 ## Formation et objectifs
@@ -89,3 +93,7 @@ Je suis à la recherche d'un stage PFE ou d'une opportunité en cybersécurité,
 - LinkedIn : [Maissa Hamdi](https://www.linkedin.com/in/maissa-hamdi-04a75a390)
 - GitHub : [maissahamdi047-sys](https://github.com/maissahamdi047-sys)
 - Email : [maissahamdi047@gmail.com](mailto:maissahamdi047@gmail.com)
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c2185b,50:6a1b4d,100:1a0b2e&height=90&section=footer" alt="Pied de page animé" width="100%" />
+</div>
