@@ -1,80 +1,91 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=220&section=header&text=Maissa%20Hamdi&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20Engineering%20Student&descSize=20&descAlignY=60&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=240&section=header&text=Maissa%20Hamdi&fontSize=56&fontColor=ffffff&fontAlignY=40&desc=Securing%20code%2C%20networks%20%26%20operations&descSize=19&descAlignY=62&animation=twinkling" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=19&duration=3000&pause=1000&color=D46A9F&center=true&vCenter=true&width=760&height=40&lines=Final-year+Cybersecurity+Engineering+student+at+Tek-Up;DevSecOps+%7C+SOC+%2F+Blue+Team+%7C+Network+%26+Cloud+Security;Building+secure+pipelines%2C+detection+labs+and+resilient+networks;Seeking+a+PFE+internship+for+2026-2027" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=D46A9F&background=1A0B2E00&center=true&vCenter=true&width=780&height=45&lines=%24+whoami+%E2%86%92+cybersecurity+engineering+student;%24+focus+%E2%86%92+DevSecOps+%7C+SOC+%7C+Network+Security;%24+building+%E2%86%92+secure+pipelines+%26+detection+labs;%24+status+%E2%86%92+open+to+PFE+2026-2027" alt="Typing animation"/>
 
 <br/>
 
-![DevSecOps](https://img.shields.io/badge/DevSecOps-C2185B?style=for-the-badge) ![SOC / Blue Team](https://img.shields.io/badge/SOC%20%2F%20Blue%20Team-D46A9F?style=for-the-badge) ![Network Security](https://img.shields.io/badge/Network%20Security-9C6BA0?style=for-the-badge) ![Pentesting](https://img.shields.io/badge/Pentesting-8B3A62?style=for-the-badge)
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-D46A9F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maissa-hamdi-04a75a390)
 [![Email](https://img.shields.io/badge/Email-C2185B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maissahamdi047@gmail.com)
-![Profile views](https://komarev.com/ghpvc/?username=maissahamdi047-sys&label=Profile%20views&color=C2185B&style=for-the-badge)
+![Views](https://komarev.com/ghpvc/?username=maissahamdi047-sys&label=Views&color=6a1b4d&style=for-the-badge)
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=2&section=header" width="100%"/>
 
-## ◆ About
+## ◆ Profile
 
-Final-year cybersecurity engineering student at **Tek-Up University, Tunisia**, specializing in information systems and network security. My work combines secure software delivery, security monitoring, and resilient network design, validated through hands-on labs and an internship in banking infrastructure.
+```bash
+maissa@tek-up:~$ cat profile.txt
 
-| | Focus | Highlights |
-|---|---|---|
-| 🔐 | **DevSecOps** | CI/CD pipeline with SAST, secret scanning, dependency checks and container scanning |
-| 🛡️ | **SOC / Blue Team** | Open-source SOC lab with alert-to-case workflow validated by controlled simulations |
-| 🌐 | **Network Security** | Segmented and redundant architectures: VLAN, ACL, OSPF/BGP, HSRP, MPLS |
+  Name       : Maissa Hamdi
+  Role       : Final-year Cybersecurity Engineering student
+  School     : Tek-Up University, Tunisia
+  Specialty  : Computer Systems & Network Security
+  Interests  : DevSecOps · SOC / Blue Team · Network & Cloud Security
+  Languages  : Arabic (native) · French · English
+  Status     : Seeking a PFE internship (2026-2027)
+```
 
-📚 **In active training:** RHCSA · AWS SAA-C03 · ISO/IEC 27001 Foundation
-🗣️ **Languages:** Arabic (native) · French · English
+> *Security is not a feature added at the end. It is a habit built into every commit, every packet path, and every alert.*
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=2&section=header" width="100%"/>
 
-## ◆ Tech Stack
+## ◆ How I Think About Security
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1a0b2e','primaryTextColor':'#ffffff','primaryBorderColor':'#c2185b','lineColor':'#d46a9f','fontFamily':'Poppins'}}}%%
+flowchart LR
+    A[Code] --> B[Build]
+    B --> C[Scan<br/>SAST · Secrets · Deps]
+    C --> D[Container<br/>Trivy]
+    D --> E[Deploy]
+    E --> F[Monitor<br/>Wazuh · Suricata]
+    F --> G[Respond<br/>TheHive · Shuffle]
+    G -.feedback.-> A
+    style C fill:#6a1b4d,stroke:#d46a9f,color:#fff
+    style D fill:#6a1b4d,stroke:#d46a9f,color:#fff
+    style F fill:#c2185b,stroke:#d46a9f,color:#fff
+    style G fill:#c2185b,stroke:#d46a9f,color:#fff
+```
 
 <div align="center">
 
-**DevSecOps & CI/CD**<br/>
-![Docker](https://img.shields.io/badge/Docker-1a0b2e?style=for-the-badge&logo=docker&logoColor=D46A9F) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1a0b2e?style=for-the-badge&logo=githubactions&logoColor=D46A9F) ![Trivy](https://img.shields.io/badge/Trivy-1a0b2e?style=for-the-badge&logo=aquasecurity&logoColor=D46A9F) ![Semgrep](https://img.shields.io/badge/Semgrep-1a0b2e?style=for-the-badge&logo=semgrep&logoColor=D46A9F) ![Gitleaks](https://img.shields.io/badge/Gitleaks-1a0b2e?style=for-the-badge&logoColor=D46A9F) ![Red Hat](https://img.shields.io/badge/Red_Hat-1a0b2e?style=for-the-badge&logo=redhat&logoColor=D46A9F)
-
-**Security & SOC**<br/>
-![pfSense](https://img.shields.io/badge/pfSense-1a0b2e?style=for-the-badge&logo=pfsense&logoColor=D46A9F) ![Suricata](https://img.shields.io/badge/Suricata-1a0b2e?style=for-the-badge&logo=suricata&logoColor=D46A9F) ![Wazuh](https://img.shields.io/badge/Wazuh-1a0b2e?style=for-the-badge&logo=wazuh&logoColor=D46A9F) ![TheHive](https://img.shields.io/badge/TheHive-1a0b2e?style=for-the-badge&logo=hive&logoColor=D46A9F) ![Shuffle](https://img.shields.io/badge/Shuffle-1a0b2e?style=for-the-badge&logoColor=D46A9F)
-
-**Offensive / Web Security**<br/>
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-1a0b2e?style=for-the-badge&logo=burpsuite&logoColor=D46A9F) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-1a0b2e?style=for-the-badge&logo=kalilinux&logoColor=D46A9F) ![OWASP](https://img.shields.io/badge/OWASP-1a0b2e?style=for-the-badge&logo=owasp&logoColor=D46A9F)
-
-**Networks & Cloud**<br/>
-![Cisco](https://img.shields.io/badge/Cisco_IOS-1a0b2e?style=for-the-badge&logo=cisco&logoColor=D46A9F) ![GNS3](https://img.shields.io/badge/GNS3-1a0b2e?style=for-the-badge&logoColor=D46A9F) ![AWS](https://img.shields.io/badge/AWS-1a0b2e?style=for-the-badge&logo=amazonwebservices&logoColor=D46A9F) ![Zabbix](https://img.shields.io/badge/Zabbix-1a0b2e?style=for-the-badge&logo=zabbix&logoColor=D46A9F)
-
-**Development & Data**<br/>
-![Python](https://img.shields.io/badge/Python-1a0b2e?style=for-the-badge&logo=python&logoColor=D46A9F) ![Java](https://img.shields.io/badge/Java-1a0b2e?style=for-the-badge&logo=openjdk&logoColor=D46A9F) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-1a0b2e?style=for-the-badge&logo=springboot&logoColor=D46A9F) ![Next.js](https://img.shields.io/badge/Next.js-1a0b2e?style=for-the-badge&logo=nextdotjs&logoColor=D46A9F) ![FastAPI](https://img.shields.io/badge/FastAPI-1a0b2e?style=for-the-badge&logo=fastapi&logoColor=D46A9F) ![MySQL](https://img.shields.io/badge/MySQL-1a0b2e?style=for-the-badge&logo=mysql&logoColor=D46A9F) ![SQLite](https://img.shields.io/badge/SQLite-1a0b2e?style=for-the-badge&logo=sqlite&logoColor=D46A9F)
+| 🛠️ **Shift left** | 🔭 **Detect early** | ⚡ **Respond fast** |
+|:---:|:---:|:---:|
+| Security checks inside the CI/CD pipeline | Segmented networks with monitored zones | Alerts that turn into cases and actions |
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=2&section=header" width="100%"/>
 
-## ◆ Featured Projects
+## ◆ Mission Log
+
+*Featured projects, presented like case files.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🛒 King Shopping
-`In progress`
+#### 🛒 OPERATION: KING SHOPPING
+`STATUS: IN PROGRESS` · `DOMAIN: DevSecOps`
 
-Security-integrated e-commerce platform. The GitHub Actions pipeline runs on a self-hosted runner with **SAST**, **secret scanning**, **dependency analysis** and **container scanning**.
+**Objective:** deliver an e-commerce platform with security built into the pipeline.
+**Approach:** GitHub Actions on a self-hosted runner with **SAST**, **secret scanning**, **dependency analysis** and **container scanning**.
 
-**Stack:** Spring Boot · Next.js · FastAPI · MySQL · Docker · Trivy · Semgrep · Gitleaks
+`Spring Boot` `Next.js` `FastAPI` `MySQL` `Docker` `Trivy` `Semgrep` `Gitleaks`
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ Open-Source SOC Lab
+#### 🛡️ OPERATION: OPEN SOC
+`STATUS: VALIDATED` · `DOMAIN: Blue Team`
 
-Segmented WAN/LAN/DMZ lab connecting pfSense/Suricata, Wazuh, Shuffle and TheHive. Attack simulations validated the *Monitor → Detect → Analyze → Respond* workflow.
+**Objective:** detect and handle incidents end to end.
+**Approach:** segmented WAN/LAN/DMZ lab linking pfSense/Suricata, Wazuh, Shuffle and TheHive, tested with controlled attack simulations.
 
-**Stack:** pfSense · Suricata · Wazuh · TheHive · Shuffle · Kali
+`pfSense` `Suricata` `Wazuh` `TheHive` `Shuffle` `Kali`
 
 [Repository](https://github.com/maissahamdi047-sys/SOC) · [Demo](https://github.com/maissahamdi047-sys/SOC/releases/download/v1.1.1/soc.mp4)
 
@@ -83,22 +94,26 @@ Segmented WAN/LAN/DMZ lab connecting pfSense/Suricata, Wazuh, Shuffle and TheHiv
 <tr>
 <td width="50%" valign="top">
 
-### 🐍 PyHunter
+#### 🐍 OPERATION: PYHUNTER
+`STATUS: COMPLETE` · `DOMAIN: Detection`
 
-Python CLI for PCAP/PCAPNG, authentication logs and Windows EVTX/XML triage. YAML rules detect port scans, brute force and suspicious DNS; JSON/HTML reports with ATT&CK mapping and optional VirusTotal enrichment.
+**Objective:** triage network and host artifacts quickly.
+**Approach:** Python CLI reading PCAP/PCAPNG, auth logs and EVTX/XML, with YAML rules (port scan, brute force, suspicious DNS), ATT&CK mapping, JSON/HTML reports and optional VirusTotal enrichment.
 
-**Stack:** Python · Scapy · YAML · VirusTotal API · pytest
+`Python` `Scapy` `YAML` `pytest`
 
 [Repository](https://github.com/maissahamdi047-sys/PyHunter)
 
 </td>
 <td width="50%" valign="top">
 
-### 🌐 VPN-MPLS & Redundant LAN
+#### 🌐 OPERATION: BACKBONE
+`STATUS: COMPLETE` · `DOMAIN: Networks`
 
-GNS3 design for headquarters and branch: MPLS/VRF with MP-BGP, redundant LAN (HSRP, EtherChannel, OSPF), centralized monitoring and access control.
+**Objective:** connect headquarters and branch securely and redundantly.
+**Approach:** MPLS/VRF with MP-BGP, redundant LAN (HSRP, EtherChannel, OSPF), Zabbix monitoring and access control.
 
-**Stack:** GNS3 · Cisco IOS · MPLS · OSPF · Zabbix
+`GNS3` `Cisco IOS` `MPLS` `OSPF` `Zabbix`
 
 [Repository](https://github.com/maissahamdi047-sys/Network-Architecture-and-Security)
 
@@ -107,22 +122,26 @@ GNS3 design for headquarters and branch: MPLS/VRF with MP-BGP, redundant LAN (HS
 <tr>
 <td width="50%" valign="top">
 
-### 🏗️ High-Availability Hosting Platform
+#### 🏗️ OPERATION: ALWAYS-ON
+`STATUS: COMPLETE` · `DOMAIN: High availability`
 
-Two-VM platform showing load balancing and failover: HAProxy/Keepalived, PostgreSQL replication, Redis Sentinel, Prometheus/Grafana monitoring.
+**Objective:** keep two applications available when a node fails.
+**Approach:** two-VM platform with HAProxy/Keepalived, PostgreSQL replication, Redis Sentinel and Prometheus/Grafana.
 
-**Stack:** Docker Compose · Flask · HAProxy · PostgreSQL · Grafana
+`Docker Compose` `Flask` `HAProxy` `PostgreSQL` `Grafana`
 
 [Repository](https://github.com/maissahamdi047-sys/Plateforme-hebergement-HA)
 
 </td>
 <td width="50%" valign="top">
 
-### 🖥️ GOAD Lab: Active Directory
+#### 🖥️ OPERATION: DOMAIN CONTROL
+`STATUS: COMPLETE` · `DOMAIN: Active Directory`
 
-Authorized, isolated lab covering AD enumeration, authentication weaknesses, attack-path analysis and remediation recommendations.
+**Objective:** understand how AD attack paths work, and how to close them.
+**Approach:** authorized GOAD lab covering enumeration, authentication weaknesses, attack-path analysis and remediation.
 
-**Stack:** Active Directory · BloodHound · Impacket · Kali
+`BloodHound` `Impacket` `Kali`
 
 [Repository](https://github.com/maissahamdi047-sys/GOAD_Lab)
 
@@ -130,58 +149,64 @@ Authorized, isolated lab covering AD enumeration, authentication weaknesses, att
 </tr>
 </table>
 
-### Security Assessments & Research
+### 🔬 Research Lab
 
 *Authorized, isolated lab environments only.*
 
-| Project | Description | Links |
+| Case | What I studied | Links |
 |---|---|---|
-| 🦠 **AsyncRAT Case Study** | Static and dynamic malware analysis, ATT&CK mapping, defensive detection guidance | [Repo](https://github.com/maissahamdi047-sys/AsyncRAT) · [Demo](https://github.com/maissahamdi047-sys/AsyncRAT/releases/download/v1.1.2/analyse.dynamique.mp4) |
-| 🔍 **OWASP Top 10 — Juice Shop** | Vulnerability assessment with evidence, impact and remediation | [Repo](https://github.com/maissahamdi047-sys/Juice_shop) · [Demo](https://github.com/maissahamdi047-sys/Juice_shop/releases/download/v1.5/Enregistrement.de.l.ecran.2026-03-10.060319.mp4) |
-| 🔐 **Ransomware Simulation** | Educational simulation for detection and response. ⚠️ Isolated lab only | [Demo](https://github.com/maissahamdi047-sys/Ransomware/releases/download/v1.0/Scenario.mp4) |
-| 🔐 **Recon** | Facial-recognition access-control prototype (LBPH, encrypted data, log integrity). Academic prototype | [Repo](https://github.com/maissahamdi047-sys/Biometrics) |
+| 🦠 **AsyncRAT** | Static and dynamic malware analysis, ATT&CK mapping, detection guidance | [Repo](https://github.com/maissahamdi047-sys/AsyncRAT) · [Demo](https://github.com/maissahamdi047-sys/AsyncRAT/releases/download/v1.1.2/analyse.dynamique.mp4) |
+| 🔍 **Juice Shop** | OWASP Top 10 (2021) assessment with evidence, impact and fixes | [Repo](https://github.com/maissahamdi047-sys/Juice_shop) · [Demo](https://github.com/maissahamdi047-sys/Juice_shop/releases/download/v1.5/Enregistrement.de.l.ecran.2026-03-10.060319.mp4) |
+| 🔐 **Ransomware simulation** | Educational scenario for detection and response. ⚠️ Isolated lab only | [Demo](https://github.com/maissahamdi047-sys/Ransomware/releases/download/v1.0/Scenario.mp4) |
+| 👁️ **Recon** | Facial-recognition access control prototype (LBPH, encrypted data, log integrity). Academic prototype | [Repo](https://github.com/maissahamdi047-sys/Biometrics) |
 
 <details>
-<summary><b>Other development projects</b></summary>
+<summary><b>📁 More builds (development projects)</b></summary>
 
 <br/>
 
 | Project | Description | Links |
 |---|---|---|
-| 🦷 **Dental Clinic Management** | Symfony app: patient records, appointments, invoicing, PDF, Stripe | [Repo](https://github.com/maissahamdi047-sys/Dental-Clinic) · [Demo](https://github.com/maissahamdi047-sys/Dental-Clinic/releases/download/v1.2/Enregistrement.2026-06-18.212640.mp4) |
+| 🦷 **Dental Clinic Management** | Symfony app: records, appointments, invoicing, PDF, Stripe | [Repo](https://github.com/maissahamdi047-sys/Dental-Clinic) · [Demo](https://github.com/maissahamdi047-sys/Dental-Clinic/releases/download/v1.2/Enregistrement.2026-06-18.212640.mp4) |
 | 🌍 **Tunisco** | Tourism website prototype with interactive map and booking flow | [Screenshot](https://github.com/maissahamdi047-sys/TUNISCO/releases/download/v1.3/1777157875891.jpg) |
-| 🤖 **Mars AI Assistant** | Streamlit chatbot (Groq, Gemini) with voice input and document upload | [Repo](https://github.com/maissahamdi047-sys/chatbot) |
+| 🤖 **Mars AI Assistant** | Streamlit chatbot (Groq, Gemini) with voice input and uploads | [Repo](https://github.com/maissahamdi047-sys/chatbot) |
 | 🎮 **Hangman Game** | JavaFX game packaged with Maven | [Repo](https://github.com/maissahamdi047-sys/Hangman_Game) |
 
 </details>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=2&section=header" width="100%"/>
 
+## ◆ Toolbox
+
+<div align="center">
+
+![Docker](https://img.shields.io/badge/Docker-1a0b2e?style=for-the-badge&logo=docker&logoColor=D46A9F) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1a0b2e?style=for-the-badge&logo=githubactions&logoColor=D46A9F) ![Trivy](https://img.shields.io/badge/Trivy-1a0b2e?style=for-the-badge&logo=aquasecurity&logoColor=D46A9F) ![Semgrep](https://img.shields.io/badge/Semgrep-1a0b2e?style=for-the-badge&logo=semgrep&logoColor=D46A9F) ![Gitleaks](https://img.shields.io/badge/Gitleaks-1a0b2e?style=for-the-badge&logoColor=D46A9F) ![Red Hat](https://img.shields.io/badge/Red_Hat-1a0b2e?style=for-the-badge&logo=redhat&logoColor=D46A9F)
+![pfSense](https://img.shields.io/badge/pfSense-1a0b2e?style=for-the-badge&logo=pfsense&logoColor=D46A9F) ![Suricata](https://img.shields.io/badge/Suricata-1a0b2e?style=for-the-badge&logo=suricata&logoColor=D46A9F) ![Wazuh](https://img.shields.io/badge/Wazuh-1a0b2e?style=for-the-badge&logo=wazuh&logoColor=D46A9F) ![TheHive](https://img.shields.io/badge/TheHive-1a0b2e?style=for-the-badge&logo=hive&logoColor=D46A9F) ![Shuffle](https://img.shields.io/badge/Shuffle-1a0b2e?style=for-the-badge&logoColor=D46A9F)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-1a0b2e?style=for-the-badge&logo=burpsuite&logoColor=D46A9F) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-1a0b2e?style=for-the-badge&logo=kalilinux&logoColor=D46A9F) ![OWASP](https://img.shields.io/badge/OWASP-1a0b2e?style=for-the-badge&logo=owasp&logoColor=D46A9F)
+![Cisco](https://img.shields.io/badge/Cisco_IOS-1a0b2e?style=for-the-badge&logo=cisco&logoColor=D46A9F) ![GNS3](https://img.shields.io/badge/GNS3-1a0b2e?style=for-the-badge&logoColor=D46A9F) ![AWS](https://img.shields.io/badge/AWS-1a0b2e?style=for-the-badge&logo=amazonwebservices&logoColor=D46A9F) ![Zabbix](https://img.shields.io/badge/Zabbix-1a0b2e?style=for-the-badge&logo=zabbix&logoColor=D46A9F)
+![Python](https://img.shields.io/badge/Python-1a0b2e?style=for-the-badge&logo=python&logoColor=D46A9F) ![Java](https://img.shields.io/badge/Java-1a0b2e?style=for-the-badge&logo=openjdk&logoColor=D46A9F) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-1a0b2e?style=for-the-badge&logo=springboot&logoColor=D46A9F) ![Next.js](https://img.shields.io/badge/Next.js-1a0b2e?style=for-the-badge&logo=nextdotjs&logoColor=D46A9F) ![FastAPI](https://img.shields.io/badge/FastAPI-1a0b2e?style=for-the-badge&logo=fastapi&logoColor=D46A9F) ![MySQL](https://img.shields.io/badge/MySQL-1a0b2e?style=for-the-badge&logo=mysql&logoColor=D46A9F)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=2&section=header" width="100%"/>
+
 ## ◆ Experience
 
-**Network Architecture Design Intern — Banking Infrastructure**
-*BIAT Innovation & Technology · Jul. 2025 – Present · La Goulette, Tunisia (hybrid)*
+```text
+2025 ─────────────────────────────────────────────────────────── 2026
+ │ Jul 2025 → present   BIAT Innovation & Technology
+ │                      Network Architecture Design Intern · Banking Infrastructure
+ │                      La Goulette, Tunisia · Hybrid
+ │ 2026                 Tek-Up University
+ │                      DevSecOps Project · King Shopping
+```
 
-- **Segmentation:** VLAN-based separation of services (Collapsed Core)
+**BIAT Innovation & Technology** — Collapsed Core architecture work:
+- **Segmentation:** VLAN-based separation of services
 - **Hardening:** ACLs and traffic-filtering policies
 - **Routing:** OSPF and BGP for inter-site connectivity
-- **Availability:** HSRP, EtherChannel and Spanning Tree
+- **Availability:** HSRP, EtherChannel, Spanning Tree
 - **Services:** DHCP deployment
-
-**DevSecOps Project — King Shopping**
-*Tek-Up University · 2026*
-
-Secured e-commerce platform with security checks across its delivery pipeline. Work in progress.
-
-## ◆ Certifications
-
-*In active training, not yet certified.*
-
-| Certification | Status |
-|---|---|
-| RHCSA — Red Hat Certified System Administrator | 📚 In training |
-| AWS Certified Solutions Architect – Associate (SAA-C03) | 📚 In training |
-| ISO/IEC 27001 Foundation | 📚 In training |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=2&section=header" width="100%"/>
 
@@ -200,15 +225,17 @@ Secured e-commerce platform with security checks across its delivery pipeline. W
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=2&section=header" width="100%"/>
 
-## ◆ Get In Touch
-
 <div align="center">
 
-I am looking for a **DevSecOps, SOC or Network Security PFE internship for 2026–2027**. I would be glad to discuss how my academic and project experience could support your team.
+## ◆ Let's Connect
+
+```bash
+maissa@tek-up:~$ ./contact.sh --role "PFE 2026-2027" --domain "DevSecOps | SOC | Network Security"
+> Ready to contribute. Message me.
+```
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-D46A9F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maissa-hamdi-04a75a390) [![Email](https://img.shields.io/badge/Send_an_Email-C2185B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maissahamdi047@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c2185b,50:6a1b4d,100:1a0b2e&height=110&section=footer" width="100%"/>
 
 </div>
- 
