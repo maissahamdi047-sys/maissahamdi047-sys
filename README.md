@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=230&section=header&text=Maissa%20Hamdi&fontSize=54&fontColor=ffffff&fontAlignY=40&desc=Cybersecurity%20Engineering%20Student&descSize=20&descAlignY=62&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=250&section=header&text=Maissa%20Hamdi&fontSize=58&fontColor=ffffff&fontAlign=50&fontAlignY=38&desc=Cybersecurity%20Engineering%20Student&descSize=20&descAlign=50&descAlignY=58&animation=fadeIn" width="100%" alt="Maissa Hamdi"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=D46A9F&background=1A0B2E00&center=true&vCenter=true&width=780&height=45&lines=I+secure+code+before+it+ships;I+turn+alerts+into+investigations;I+design+networks+that+survive+failure;Open+to+a+PFE+internship+2026-2027" alt="Typing animation"/>
 
@@ -17,7 +17,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%" alt=""/>
 
 ## 👋 At a glance
 
@@ -31,19 +31,18 @@
 
 > *Security is a habit built into every commit, every packet path and every alert.*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%" alt=""/>
 
 ## 🧭 How I work
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1a0b2e','primaryTextColor':'#ffffff','primaryBorderColor':'#c2185b','lineColor':'#d46a9f'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
 flowchart LR
-    A[Code] --> B[Build] --> C[Scan] --> D[Container] --> E[Deploy] --> F[Monitor] --> G[Respond]
+    A["Code"]:::d --> B["Build"]:::d --> C["Scan"]:::m --> D["Container"]:::m --> E["Deploy"]:::d --> F["Monitor"]:::h --> G["Respond"]:::h
     G -.feedback.-> A
-    style C fill:#6a1b4d,stroke:#d46a9f,color:#fff
-    style D fill:#6a1b4d,stroke:#d46a9f,color:#fff
-    style F fill:#c2185b,stroke:#d46a9f,color:#fff
-    style G fill:#c2185b,stroke:#d46a9f,color:#fff
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
 ```
 
 | 🛠️ Shift left | 🔭 Detect early | ⚡ Respond fast |
@@ -51,153 +50,288 @@ flowchart LR
 | Security checks run inside the CI/CD pipeline, on every commit | Segmented networks with monitored zones | Alerts become cases and automated actions |
 | `Semgrep` `Gitleaks` `Trivy` | `Suricata` `Wazuh` `pfSense` | `TheHive` `Shuffle` |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%" alt=""/>
 
 ## 🗂️ Featured projects
 
+*Each project comes with its flow: what goes in, what happens, what comes out.*
+
 ### 🛡️ Open SOC · *Blue Team* · ✅ validated
 > **Problem:** how do you go from a network alert to a handled incident?
-> **Solution:** a segmented WAN/LAN/DMZ lab where pfSense/Suricata and Wazuh detect, Shuffle automates and TheHive tracks cases, tested with controlled attack simulations.
+> **Solution:** a full open-source SOC in a segmented WAN/LAN/DMZ lab covering Monitor → Detect → Analyze → Respond. Validated with real attacks (Nmap reconnaissance, SSH brute-force with Hydra), traced from detection to alert to case.
 
-`pfSense` `Suricata` `Wazuh` `TheHive` `Shuffle` `Kali` · [Repo](https://github.com/maissahamdi047-sys/SOC) · [Demo video](https://github.com/maissahamdi047-sys/SOC/releases/download/v1.1.1/soc.mp4)
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    A["Kali<br/>Nmap · Hydra"]:::d --> B["pfSense + Suricata<br/>WAN · LAN · DMZ"]:::m --> C["Wazuh<br/>detection · alerts"]:::m --> D["Shuffle<br/>automation"]:::h --> E["TheHive<br/>case management"]:::h
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
+
+`pfSense` `Suricata` `Wazuh` `TheHive` `Shuffle` `Kali` `VMware` · [Repo](https://github.com/maissahamdi047-sys/SOC) · [Demo video](https://github.com/maissahamdi047-sys/SOC/releases/download/v1.1.1/soc.mp4)
 
 ### 🛒 King Shopping · *DevSecOps* · 🚧 in progress
 > **Problem:** security checks that come too late are expensive.
-> **Solution:** an e-commerce platform whose GitHub Actions pipeline (self-hosted runner) runs SAST, secret scanning, dependency analysis and container scanning on every change.
+> **Solution:** a full-stack e-commerce platform whose GitHub Actions pipeline (self-hosted runner) runs SAST (Semgrep), secret scanning (Gitleaks), SCA (OWASP Dependency-Check) and container scanning (Trivy) on every push, with a backend test suite and hardened multi-stage Docker builds.
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    subgraph CI["GitHub Actions · self-hosted runner · every push"]
+      direction LR
+      T["Backend<br/>tests"]:::d --> B["SAST<br/>Semgrep"]:::m --> C["Secrets<br/>Gitleaks"]:::m --> S["SCA<br/>Dependency-Check"]:::m --> K["Multi-stage<br/>Docker build"]:::d --> E["Container scan<br/>Trivy"]:::m
+    end
+    A["Push"]:::d --> T
+    E --> F["Hardened<br/>image"]:::h
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
 
 `Spring Boot` `Next.js` `FastAPI` `MySQL` `Docker` `Trivy` `Semgrep` `Gitleaks`
 
 ### 🐍 PyHunter · *Detection* · ✅ complete
 > **Problem:** triaging network and host artifacts by hand is slow.
-> **Solution:** a Python CLI that reads PCAP/PCAPNG, auth logs and EVTX/XML, applies YAML rules (port scan, brute force, suspicious DNS), maps findings to MITRE ATT&CK and exports JSON/HTML reports, with optional VirusTotal enrichment.
+> **Solution:** a Python CLI that reads PCAP/PCAPNG, auth logs and EVTX/XML, applies YAML rules, maps findings to MITRE ATT&CK and exports JSON/HTML reports, with optional VirusTotal enrichment.
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    A["Inputs<br/>PCAP · auth logs · EVTX"]:::d --> B["YAML rules<br/>port scan · brute force · DNS"]:::m --> C["ATT&CK mapping"]:::m --> D["JSON / HTML report"]:::h
+    V["VirusTotal<br/>optional"]:::d -.enrichment.-> C
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
 
 `Python` `Scapy` `YAML` `pytest` · [Repo](https://github.com/maissahamdi047-sys/PyHunter)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🌐 Backbone · *Networks* · ✅ complete
+> **Problem:** connect headquarters and a branch securely, with no single point of failure.
+> **Solution:** designed in GNS3: an IP/MPLS backbone with VRF and MP-BGP for multi-site interconnection, a fully redundant LAN (HSRP, EtherChannel, OSPF) and centralised supervision with AAA/RADIUS and SNMPv3.
 
-#### 🌐 Backbone · *Networks*
-HQ and branch connected securely and redundantly: MPLS/VRF with MP-BGP, redundant LAN (HSRP, EtherChannel, OSPF), Zabbix monitoring, access control.
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    subgraph HQ["Headquarters"]
+      H["Redundant LAN<br/>HSRP · EtherChannel · OSPF"]:::d
+    end
+    subgraph CORE["IP/MPLS backbone"]
+      C["VRF + MP-BGP"]:::m
+    end
+    subgraph BR["Branch"]
+      B["Branch site"]:::d
+    end
+    H --> C --> B
+    Z["Zabbix · SNMPv3<br/>AAA / RADIUS"]:::h -.supervision.-> C
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
 
-`GNS3` `Cisco IOS` `OSPF` `Zabbix`
-[Repo](https://github.com/maissahamdi047-sys/Network-Architecture-and-Security)
+`GNS3` `Cisco IOS` `MPLS` `OSPF` `Zabbix` `VMware` · [Repo](https://github.com/maissahamdi047-sys/Network-Architecture-and-Security)
 
-</td>
-<td width="50%" valign="top">
+### 🏗️ Always-On · *High availability* · ✅ complete
+> **Problem:** keep two applications available when a node fails.
+> **Solution:** a two-VM platform with HAProxy/Keepalived, PostgreSQL replication, Redis Sentinel and Prometheus/Grafana monitoring.
 
-#### 🏗️ Always-On · *High availability*
-Two applications that stay up when a node fails: HAProxy/Keepalived, PostgreSQL replication, Redis Sentinel, Prometheus/Grafana.
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    U["Users"]:::d --> LB["HAProxy + Keepalived"]:::m
+    LB --> A["VM 1<br/>Flask app"]:::d
+    LB --> B["VM 2<br/>Flask app"]:::d
+    A --> DB["PostgreSQL<br/>replication"]:::m
+    B --> DB
+    A --> R["Redis Sentinel"]:::m
+    B --> R
+    P["Prometheus + Grafana"]:::h -.monitors.-> LB
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
 
-`Docker Compose` `HAProxy` `PostgreSQL` `Grafana`
-[Repo](https://github.com/maissahamdi047-sys/Plateforme-hebergement-HA)
+`Docker Compose` `Flask` `HAProxy` `PostgreSQL` `Grafana` · [Repo](https://github.com/maissahamdi047-sys/Plateforme-hebergement-HA)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### 🖥️ Domain Control · *Active Directory* · ✅ complete
+> **Problem:** understand how AD attack paths work, and how to close them.
+> **Solution:** a hands-on lab on GOAD (Game Of Active Directory), a deliberately vulnerable multi-domain environment: enumeration, lateral movement and privilege escalation (Kerberoasting, ACL abuse, pass-the-hash), then remediation.
 
-#### 🖥️ Domain Control · *Active Directory*
-Authorised GOAD lab: enumeration, authentication weaknesses, attack-path analysis, then remediation.
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    A["Enumeration<br/>BloodHound"]:::d --> B["Lateral movement<br/>Kerberoasting · pass-the-hash"]:::m --> C["Privilege escalation<br/>ACL abuse"]:::m --> D["Remediation"]:::h
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
 
-`BloodHound` `Impacket` `Kali`
-[Repo](https://github.com/maissahamdi047-sys/GOAD_Lab)
+`BloodHound` `Impacket` `Kali` · [Repo](https://github.com/maissahamdi047-sys/GOAD_Lab)
 
-</td>
-<td width="50%" valign="top">
+### ☁️ MediCare Tunis · *Cloud security*
+> **Solution:** infrastructure as code on AWS with Terraform for a small healthcare business, built for the Cloud Security course.
 
-#### ☁️ MediCare Tunis · *Cloud security*
-Infrastructure as code on AWS with Terraform for a small healthcare business, built for the Cloud Security course.
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    A["Terraform code"]:::d --> B["plan"]:::m --> C["apply"]:::m --> D["AWS resources<br/>MediCare Tunis"]:::h
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
 
 `Terraform` `AWS`
-
-</td>
-</tr>
-</table>
 
 ### 🔬 Research lab
 
 *Authorised, isolated environments only.*
 
-| Case | What I studied | Links |
-|:---|:---|:---|
-| 🦠 **AsyncRAT** | Static and dynamic malware analysis, ATT&CK mapping, detection guidance | [Repo](https://github.com/maissahamdi047-sys/AsyncRAT) · [Demo](https://github.com/maissahamdi047-sys/AsyncRAT/releases/download/v1.1.2/analyse.dynamique.mp4) |
-| 🔍 **Juice Shop** | OWASP Top 10 (2021) assessment with evidence, impact and fixes | [Repo](https://github.com/maissahamdi047-sys/Juice_shop) · [Demo](https://github.com/maissahamdi047-sys/Juice_shop/releases/download/v1.5/Enregistrement.de.l.ecran.2026-03-10.060319.mp4) |
-| 🔐 **Ransomware simulation** | Educational detection and response scenario (isolated lab only) | [Demo](https://github.com/maissahamdi047-sys/Ransomware/releases/download/v1.0/Scenario.mp4) |
-| 👁️ **Recon** | Facial-recognition access control prototype: LBPH, encrypted data, log integrity | [Repo](https://github.com/maissahamdi047-sys/Biometrics) |
+#### 🦠 AsyncRAT
+Static, dynamic and automated analysis of a live AsyncRAT sample, with full MITRE ATT&CK mapping and detection recommendations. [Repo](https://github.com/maissahamdi047-sys/AsyncRAT) · [Demo](https://github.com/maissahamdi047-sys/AsyncRAT/releases/download/v1.1.2/analyse.dynamique.mp4)
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    A["Sandbox detonation<br/>VirusTotal · ANY.RUN · Hybrid Analysis"]:::d --> B["Static analysis<br/>Detect-It-Easy · FLOSS"]:::m --> C["Dynamic analysis<br/>Process Hacker · Procmon"]:::m --> D["Findings<br/>process hollowing · Startup persistence"]:::m --> E["ATT&CK mapping<br/>+ detection advice"]:::h
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
+
+#### 🔍 Juice Shop
+Full OWASP Top 10 (2021) assessment of the intentionally vulnerable Juice Shop: attack vector, proof of exploitation, business impact and remediation for each class. [Repo](https://github.com/maissahamdi047-sys/Juice_shop) · [Demo](https://github.com/maissahamdi047-sys/Juice_shop/releases/download/v1.5/Enregistrement.de.l.ecran.2026-03-10.060319.mp4)
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    A["Attack vector<br/>per vulnerability class"]:::d --> B["Proof of exploitation<br/>Burp Suite · Hashcat"]:::m --> C["Business impact"]:::m --> D["Remediation"]:::h
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
+
+#### 🔐 Ransomware simulation
+Simulated attack chain (encryption, C2 server, decryption) built to study attacker mechanics for detection and response. ⚠️ Strictly academic, isolated environment only. [Demo](https://github.com/maissahamdi047-sys/Ransomware/releases/download/v1.0/Scenario.mp4)
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    A["Payload<br/>isolated lab"]:::d --> B["File encryption"]:::m --> C["C2 server<br/>Flask"]:::m --> D["Decryption"]:::m --> E["Study for detection<br/>and response"]:::h
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
+
+#### 👁️ Recon
+Biometric access control: LBPH facial recognition, low-light detection, AES-256 encryption of stored images and database, LSB watermarking of access logs for tamper evidence, GDPR-compliant design. [Repo](https://github.com/maissahamdi047-sys/Biometrics)
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    A["Camera<br/>low-light detection"]:::d --> B["LBPH<br/>face recognition"]:::m --> C["Access decision"]:::m --> D["AES-256 storage<br/>+ LSB-watermarked logs"]:::h
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
 
 <details>
 <summary><b>📁 More builds (development)</b></summary>
 
 <br/>
 
-| Project | Description | Links |
-|:---|:---|:---|
-| 🦷 **Dental Clinic Management** | Symfony app: records, appointments, invoicing, PDF, Stripe | [Repo](https://github.com/maissahamdi047-sys/Dental-Clinic) · [Demo](https://github.com/maissahamdi047-sys/Dental-Clinic/releases/download/v1.2/Enregistrement.2026-06-18.212640.mp4) |
-| 🌍 **Tunisco** | Tourism website prototype with interactive map and booking flow | [Screenshot](https://github.com/maissahamdi047-sys/TUNISCO/releases/download/v1.3/1777157875891.jpg) |
-| 🤖 **Mars AI Assistant** | Streamlit chatbot (Groq, Gemini) with voice input and uploads | [Repo](https://github.com/maissahamdi047-sys/chatbot) |
-| 🎮 **Hangman Game** | JavaFX game packaged with Maven | [Repo](https://github.com/maissahamdi047-sys/Hangman_Game) |
+#### 🦷 Dental Clinic Management
+Full-stack medical practice platform on Symfony: patients, scheduling, invoicing, PDF reports (DomPDF) and Stripe payments. [Repo](https://github.com/maissahamdi047-sys/Dental-Clinic) · [Demo](https://github.com/maissahamdi047-sys/Dental-Clinic/releases/download/v1.2/Enregistrement.2026-06-18.212640.mp4)
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    A["Patients"]:::d --> B["Scheduling"]:::d --> C["Invoicing"]:::m --> D["PDF reports<br/>DomPDF"]:::m
+    C --> E["Stripe<br/>payments"]:::h
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
+
+#### 🌍 Tunisco
+Tunisia tourism platform with an interactive map and booking flow. [Screenshot](https://github.com/maissahamdi047-sys/TUNISCO/releases/download/v1.3/1777157875891.jpg)
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    A["Visitor"]:::d --> B["Interactive map<br/>HTML5 · CSS3 · JS"]:::m --> C["Booking flow"]:::h
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
+
+#### 🤖 Mars AI Assistant
+Multi-model chatbot (Groq and Gemini) with voice input and file upload. [Repo](https://github.com/maissahamdi047-sys/chatbot)
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    A["Text · voice · file upload"]:::d --> B["Streamlit app"]:::m --> C["Groq / Gemini<br/>multi-model"]:::m --> D["Answer"]:::h
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
+
+#### 🎮 Hangman Game
+Graphical Hangman with a full JavaFX interface, packaged with Maven. [Repo](https://github.com/maissahamdi047-sys/Hangman_Game)
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#6a1b4d','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f','edgeLabelBackground':'#0d1117','tertiaryColor':'#0d1117','clusterBkg':'transparent','clusterBorder':'#d46a9f','titleColor':'#d46a9f'}}}%%
+flowchart LR
+    A["JavaFX interface"]:::d --> B["Maven build"]:::h
+    classDef d fill:#6a1b4d,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef m fill:#c2185b,stroke:#d46a9f,stroke-width:1.5px,color:#fff;
+    classDef h fill:#d46a9f,stroke:#ffffff,stroke-width:1.5px,color:#1a0b2e,font-weight:bold;
+```
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%" alt=""/>
 
-## 🧰 Toolbox
+## 🛠️ Tech Stack
 
 <div align="center">
 
-**DevSecOps**<br/>
-<img src="https://img.shields.io/badge/Docker-1a0b2e?style=for-the-badge&logo=docker&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-1a0b2e?style=for-the-badge&logo=githubactions&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Trivy-1a0b2e?style=for-the-badge&logo=aquasecurity&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Semgrep-1a0b2e?style=for-the-badge&logo=semgrep&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Gitleaks-1a0b2e?style=for-the-badge&logo=git&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Terraform-1a0b2e?style=for-the-badge&logo=terraform&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Red_Hat-1a0b2e?style=for-the-badge&logo=redhat&logoColor=D46A9F"/>
-<br/><br/>
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=py,java,php,js&theme=dark&perline=10" alt="py,java,php,js"/>
 
-**SOC / Blue Team**<br/>
-<img src="https://img.shields.io/badge/pfSense-1a0b2e?style=for-the-badge&logo=pfsense&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Suricata-1a0b2e?style=for-the-badge&logo=suricata&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Wazuh-1a0b2e?style=for-the-badge&logo=wazuh&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/TheHive-1a0b2e?style=for-the-badge&logo=hive&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Shuffle-1a0b2e?style=for-the-badge&logo=shuffle&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Wireshark-1a0b2e?style=for-the-badge&logo=wireshark&logoColor=D46A9F"/>
-<br/><br/>
+<br/>
 
-**Offensive (lab)**<br/>
-<img src="https://img.shields.io/badge/Kali_Linux-1a0b2e?style=for-the-badge&logo=kalilinux&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Burp_Suite-1a0b2e?style=for-the-badge&logo=burpsuite&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/OWASP-1a0b2e?style=for-the-badge&logo=owasp&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/BloodHound-1a0b2e?style=for-the-badge&logo=bloodhound&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Impacket-1a0b2e?style=for-the-badge&logo=python&logoColor=D46A9F"/>
-<br/><br/>
+**Web & Frameworks**<br/>
+<img src="https://skillicons.dev/icons?i=spring,nextjs,fastapi,flask,symfony&theme=dark&perline=10" alt="spring,nextjs,fastapi,flask,symfony"/>
 
-**Network & Cloud**<br/>
-<img src="https://img.shields.io/badge/Cisco_IOS-1a0b2e?style=for-the-badge&logo=cisco&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/GNS3-1a0b2e?style=for-the-badge&logo=gns3&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Zabbix-1a0b2e?style=for-the-badge&logo=zabbix&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/AWS-1a0b2e?style=for-the-badge&logo=amazonwebservices&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/HAProxy-1a0b2e?style=for-the-badge&logo=haproxy&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Grafana-1a0b2e?style=for-the-badge&logo=grafana&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Prometheus-1a0b2e?style=for-the-badge&logo=prometheus&logoColor=D46A9F"/>
-<br/><br/>
+<br/>
 
-**Development**<br/>
-<img src="https://img.shields.io/badge/Python-1a0b2e?style=for-the-badge&logo=python&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Java-1a0b2e?style=for-the-badge&logo=openjdk&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Spring_Boot-1a0b2e?style=for-the-badge&logo=springboot&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Next.js-1a0b2e?style=for-the-badge&logo=nextdotjs&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/FastAPI-1a0b2e?style=for-the-badge&logo=fastapi&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Flask-1a0b2e?style=for-the-badge&logo=flask&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/MySQL-1a0b2e?style=for-the-badge&logo=mysql&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/PostgreSQL-1a0b2e?style=for-the-badge&logo=postgresql&logoColor=D46A9F"/>
-<img src="https://img.shields.io/badge/Redis-1a0b2e?style=for-the-badge&logo=redis&logoColor=D46A9F"/>
-<br/><br/>
+**DevOps & Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=docker,githubactions,terraform,aws,linux,git,github&theme=dark&perline=10" alt="docker,githubactions,terraform,aws,linux,git,github"/><br/>
+<img src="https://img.shields.io/badge/Red_Hat-1a0b2e?style=for-the-badge&logo=redhat&logoColor=D46A9F" alt="Red Hat"/>
+
+<br/>
+
+**Data, Databases & Monitoring**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,grafana,prometheus&theme=dark&perline=10" alt="mysql,postgres,redis,grafana,prometheus"/><br/>
+<img src="https://img.shields.io/badge/Zabbix-1a0b2e?style=for-the-badge&logo=zabbix&logoColor=D46A9F" alt="Zabbix"/> <img src="https://img.shields.io/badge/HAProxy-1a0b2e?style=for-the-badge&logo=haproxy&logoColor=D46A9F" alt="HAProxy"/>
+
+<br/>
+
+**Security & Offensive (lab)**<br/>
+<img src="https://skillicons.dev/icons?i=kali,burpsuite&theme=dark&perline=10" alt="kali,burpsuite"/><br/>
+<img src="https://img.shields.io/badge/OWASP-1a0b2e?style=for-the-badge&logo=owasp&logoColor=D46A9F" alt="OWASP"/> <img src="https://img.shields.io/badge/Wireshark-1a0b2e?style=for-the-badge&logo=wireshark&logoColor=D46A9F" alt="Wireshark"/> <img src="https://img.shields.io/badge/BloodHound-1a0b2e?style=for-the-badge&logo=bloodhound&logoColor=D46A9F" alt="BloodHound"/> <img src="https://img.shields.io/badge/Impacket-1a0b2e?style=for-the-badge&logo=python&logoColor=D46A9F" alt="Impacket"/>
+
+<br/>
+
+**SOC, Network & Pipeline Security**<br/>
+<img src="https://img.shields.io/badge/Wazuh-1a0b2e?style=for-the-badge&logo=wazuh&logoColor=D46A9F" alt="Wazuh"/> <img src="https://img.shields.io/badge/Suricata-1a0b2e?style=for-the-badge&logo=suricata&logoColor=D46A9F" alt="Suricata"/> <img src="https://img.shields.io/badge/pfSense-1a0b2e?style=for-the-badge&logo=pfsense&logoColor=D46A9F" alt="pfSense"/> <img src="https://img.shields.io/badge/TheHive-1a0b2e?style=for-the-badge&logo=hive&logoColor=D46A9F" alt="TheHive"/> <img src="https://img.shields.io/badge/Shuffle-1a0b2e?style=for-the-badge&logo=shuffle&logoColor=D46A9F" alt="Shuffle"/><br/>
+<img src="https://img.shields.io/badge/Cisco_IOS-1a0b2e?style=for-the-badge&logo=cisco&logoColor=D46A9F" alt="Cisco IOS"/> <img src="https://img.shields.io/badge/GNS3-1a0b2e?style=for-the-badge&logo=gns3&logoColor=D46A9F" alt="GNS3"/> <img src="https://img.shields.io/badge/Trivy-1a0b2e?style=for-the-badge&logo=aquasecurity&logoColor=D46A9F" alt="Trivy"/> <img src="https://img.shields.io/badge/Semgrep-1a0b2e?style=for-the-badge&logo=semgrep&logoColor=D46A9F" alt="Semgrep"/> <img src="https://img.shields.io/badge/Gitleaks-1a0b2e?style=for-the-badge&logo=git&logoColor=D46A9F" alt="Gitleaks"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%" alt=""/>
 
 ## 💼 Experience
 
@@ -210,18 +344,21 @@ Collapsed Core design for banking infrastructure:
 - **Availability:** HSRP, EtherChannel, Spanning Tree
 - **Services:** DHCP deployment
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%" alt=""/>
 
 ## 📊 GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=maissahamdi047-sys&show_icons=true&hide_border=true&count_private=true&bg_color=1a0b2e&title_color=D46A9F&icon_color=C2185B&text_color=FFFFFF&ring_color=C2185B" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maissahamdi047-sys&layout=compact&hide_border=true&langs_count=8&bg_color=1a0b2e&title_color=D46A9F&text_color=FFFFFF" width="48%"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmaissahamdi047-sys&query=%24.public_repos&label=Public repos&style=for-the-badge&color=6a1b4d&labelColor=1a0b2e&logo=github&logoColor=D46A9F" alt="Public repos"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmaissahamdi047-sys&query=%24.followers&label=Followers&style=for-the-badge&color=6a1b4d&labelColor=1a0b2e&logo=github&logoColor=D46A9F" alt="Followers"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmaissahamdi047-sys&query=%24.following&label=Following&style=for-the-badge&color=6a1b4d&labelColor=1a0b2e&logo=github&logoColor=D46A9F" alt="Following"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=maissahamdi047-sys&bg_color=1a0b2e&color=D46A9F&line=C2185B&point=FFFFFF&area=true&area_color=6a1b4d&hide_border=true" width="100%"/>
+<br/><br/>
 
-<br/>
+<img src="https://raw.githubusercontent.com/maissahamdi047-sys/maissahamdi047-sys/output/github-snake-dark.svg" alt="Contribution snake" width="100%"/>
+
+<br/><br/>
 
 ## 🤝 Let's connect
 
@@ -231,6 +368,6 @@ Looking for a **PFE internship (2026-2027)** in **DevSecOps · SOC · Network Se
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-D46A9F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maissa-hamdi-04a75a390) [![Email](https://img.shields.io/badge/Send_an_Email-C2185B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maissahamdi047@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c2185b,50:6a1b4d,100:1a0b2e&height=100&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c2185b,50:6a1b4d,100:1a0b2e&height=100&section=footer&animation=twinkling" width="100%" alt=""/>
 
 </div>
