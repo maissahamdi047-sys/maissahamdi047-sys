@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=230&section=header&text=Maissa%20Hamdi&fontSize=54&fontColor=ffffff&fontAlignY=40&desc=Cybersecurity%20Engineering%20Student&descSize=20&descAlignY=62" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=230&section=header&text=Maissa%20Hamdi&fontSize=54&fontColor=ffffff&fontAlignY=40&desc=Cybersecurity%20Engineering%20Student&descSize=20&descAlignY=62&animation=twinkling" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=D46A9F&background=1A0B2E00&center=true&vCenter=true&width=780&height=45&lines=I+secure+code+before+it+ships;I+turn+alerts+into+investigations;I+design+networks+that+survive+failure;Open+to+a+PFE+internship+2026-2027" alt="Typing animation"/>
 
@@ -17,7 +17,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%"/>
 
 ## 👋 At a glance
 
@@ -31,7 +31,7 @@
 
 > *Security is a habit built into every commit, every packet path and every alert.*
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%"/>
 
 ## 🧭 How I work
 
@@ -51,7 +51,7 @@ flowchart LR
 | Security checks run inside the CI/CD pipeline, on every commit | Segmented networks with monitored zones | Alerts become cases and automated actions |
 | `Semgrep` `Gitleaks` `Trivy` | `Suricata` `Wazuh` `pfSense` | `TheHive` `Shuffle` |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%"/>
 
 ## 🗂️ Featured projects
 
@@ -140,19 +140,64 @@ Infrastructure as code on AWS with Terraform for a small healthcare business, bu
 
 </details>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%"/>
 
 ## 🧰 Toolbox
 
-| Area | Tools |
-|:---|:---|
-| **DevSecOps** | `Docker` `GitHub Actions` `Trivy` `Semgrep` `Gitleaks` `Terraform` |
-| **SOC / Blue Team** | `pfSense` `Suricata` `Wazuh` `TheHive` `Shuffle` |
-| **Offensive (lab)** | `Kali Linux` `Burp Suite` `BloodHound` `Impacket` `OWASP` |
-| **Network & Cloud** | `Cisco IOS` `GNS3` `Zabbix` `AWS` |
-| **Development** | `Python` `Java` `Spring Boot` `Next.js` `FastAPI` `MySQL` |
+<div align="center">
 
----
+**DevSecOps**<br/>
+<img src="https://img.shields.io/badge/Docker-1a0b2e?style=for-the-badge&logo=docker&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-1a0b2e?style=for-the-badge&logo=githubactions&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Trivy-1a0b2e?style=for-the-badge&logo=aquasecurity&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Semgrep-1a0b2e?style=for-the-badge&logo=semgrep&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Gitleaks-1a0b2e?style=for-the-badge&logo=git&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Terraform-1a0b2e?style=for-the-badge&logo=terraform&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Red_Hat-1a0b2e?style=for-the-badge&logo=redhat&logoColor=D46A9F"/>
+<br/><br/>
+
+**SOC / Blue Team**<br/>
+<img src="https://img.shields.io/badge/pfSense-1a0b2e?style=for-the-badge&logo=pfsense&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Suricata-1a0b2e?style=for-the-badge&logo=suricata&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Wazuh-1a0b2e?style=for-the-badge&logo=wazuh&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/TheHive-1a0b2e?style=for-the-badge&logo=hive&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Shuffle-1a0b2e?style=for-the-badge&logo=shuffle&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Wireshark-1a0b2e?style=for-the-badge&logo=wireshark&logoColor=D46A9F"/>
+<br/><br/>
+
+**Offensive (lab)**<br/>
+<img src="https://img.shields.io/badge/Kali_Linux-1a0b2e?style=for-the-badge&logo=kalilinux&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Burp_Suite-1a0b2e?style=for-the-badge&logo=burpsuite&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/OWASP-1a0b2e?style=for-the-badge&logo=owasp&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/BloodHound-1a0b2e?style=for-the-badge&logo=bloodhound&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Impacket-1a0b2e?style=for-the-badge&logo=python&logoColor=D46A9F"/>
+<br/><br/>
+
+**Network & Cloud**<br/>
+<img src="https://img.shields.io/badge/Cisco_IOS-1a0b2e?style=for-the-badge&logo=cisco&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/GNS3-1a0b2e?style=for-the-badge&logo=gns3&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Zabbix-1a0b2e?style=for-the-badge&logo=zabbix&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/AWS-1a0b2e?style=for-the-badge&logo=amazonwebservices&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/HAProxy-1a0b2e?style=for-the-badge&logo=haproxy&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Grafana-1a0b2e?style=for-the-badge&logo=grafana&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Prometheus-1a0b2e?style=for-the-badge&logo=prometheus&logoColor=D46A9F"/>
+<br/><br/>
+
+**Development**<br/>
+<img src="https://img.shields.io/badge/Python-1a0b2e?style=for-the-badge&logo=python&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Java-1a0b2e?style=for-the-badge&logo=openjdk&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Spring_Boot-1a0b2e?style=for-the-badge&logo=springboot&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Next.js-1a0b2e?style=for-the-badge&logo=nextdotjs&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/FastAPI-1a0b2e?style=for-the-badge&logo=fastapi&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Flask-1a0b2e?style=for-the-badge&logo=flask&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/MySQL-1a0b2e?style=for-the-badge&logo=mysql&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/PostgreSQL-1a0b2e?style=for-the-badge&logo=postgresql&logoColor=D46A9F"/>
+<img src="https://img.shields.io/badge/Redis-1a0b2e?style=for-the-badge&logo=redis&logoColor=D46A9F"/>
+<br/><br/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%"/>
 
 ## 💼 Experience
 
@@ -165,7 +210,7 @@ Collapsed Core design for banking infrastructure:
 - **Availability:** HSRP, EtherChannel, Spanning Tree
 - **Services:** DHCP deployment
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:c2185b,100:1a0b2e&height=3&section=header&animation=twinkling" width="100%"/>
 
 ## 📊 GitHub activity
 
@@ -174,14 +219,18 @@ Collapsed Core design for banking infrastructure:
 <img src="https://github-readme-stats.vercel.app/api?username=maissahamdi047-sys&show_icons=true&hide_border=true&count_private=true&bg_color=1a0b2e&title_color=D46A9F&icon_color=C2185B&text_color=FFFFFF&ring_color=C2185B" width="48%"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maissahamdi047-sys&layout=compact&hide_border=true&langs_count=8&bg_color=1a0b2e&title_color=D46A9F&text_color=FFFFFF" width="48%"/>
 
-<br/><br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=maissahamdi047-sys&bg_color=1a0b2e&color=D46A9F&line=C2185B&point=FFFFFF&area=true&area_color=6a1b4d&hide_border=true" width="100%"/>
+
+<br/>
 
 ## 🤝 Let's connect
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=D46A9F&background=1A0B2E00&center=true&vCenter=true&width=700&height=40&lines=Let%27s+talk+DevSecOps;Let%27s+talk+SOC+%26+detection;Let%27s+talk+secure+networks" alt="Typing"/>
 
 Looking for a **PFE internship (2026-2027)** in **DevSecOps · SOC · Network Security**.
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-D46A9F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maissa-hamdi-04a75a390) [![Email](https://img.shields.io/badge/Send_an_Email-C2185B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maissahamdi047@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c2185b,50:6a1b4d,100:1a0b2e&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c2185b,50:6a1b4d,100:1a0b2e&height=100&section=footer&animation=twinkling" width="100%"/>
 
 </div>
