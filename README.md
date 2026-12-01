@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=230&section=header&text=Maissa%20Hamdi&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20Engineering%20Student&descSize=20&descAlignY=60" width="100%" alt="Maissa Hamdi, Cybersecurity Engineering Student"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=230&section=header&animation=fadeIn&text=Maissa%20Hamdi&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20Engineering%20Student&descSize=20&descAlignY=60" width="100%" alt="Maissa Hamdi, Cybersecurity Engineering Student"/>
 
-### DevSecOps · SOC / Blue Team · Network & Cloud Security
+<a href="#featured-projects"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=D46A9F&center=true&vCenter=true&width=620&height=40&lines=DevSecOps+%C2%B7+CI%2FCD+Security;SOC+%2F+Blue+Team+%C2%B7+Detection+%26+Response;Network+%26+Cloud+Security;Security+Automation" alt="DevSecOps, SOC / Blue Team, Network and Cloud Security, Security Automation"/></a>
 
 TEK-UP University, Tunis · **Open to a PFE internship (2026–2027)**
 
@@ -16,7 +16,7 @@ TEK-UP University, Tunis · **Open to a PFE internship (2026–2027)**
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maissa_Hamdi-d46a9f?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maissa-hamdi-04a75a390)
 [![Email](https://img.shields.io/badge/Email-maissahamdi047%40gmail.com-c2185b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maissahamdi047@gmail.com)
 
-[About](#about) · [Expertise](#expertise) · [Experience](#education--experience) · [Projects](#featured-projects) · [Labs](#research--security-labs) · [Skills](#technical-skills) · [Certifications](#certifications--learning-path) · [Contact](#contact)
+[About](#about) · [Expertise](#expertise) · [Experience](#education--experience) · [Projects](#featured-projects) · [Labs](#research--security-labs) · [Skills](#technical-skills) · [Contact](#contact)
 
 </div>
 
@@ -84,7 +84,7 @@ flowchart LR
 
 ## Featured Projects
 
-### Open SOC · Security Operations / Blue Team
+### 🛡️ Open SOC · Security Operations / Blue Team
 
 **Status:** validated · Academic team project with Aymen Reguigui, TEK-UP University, 2025–2026
 
@@ -109,7 +109,7 @@ flowchart LR
 
 ---
 
-### King Shopping · DevSecOps CI/CD
+### 🛒 King Shopping · DevSecOps CI/CD
 
 **Status:** in progress
 
@@ -132,7 +132,7 @@ flowchart LR
 
 ---
 
-### PyHunter · Python Security Analysis
+### 🐍 PyHunter · Python Security Analysis
 
 **Status:** complete
 
@@ -159,7 +159,7 @@ flowchart LR
 
 ---
 
-### Backbone · Network Architecture & Security
+### 🌐 Backbone · Network Architecture & Security
 
 **Status:** complete · Academic team project with Aymen Reguigui, TEK-UP University, 2025–2026
 
@@ -188,17 +188,17 @@ flowchart LR
 
 ## Additional Projects
 
-#### Always-On · High availability platform
+#### ♻️ Always-On · High availability platform
 **Need:** keep two applications available when a node fails.
 **Solution:** two-VM platform running a help-desk and a shop application behind a keepalived virtual IP and HAProxy. PostgreSQL 16 streaming replication with automatic failover (about 10 s), Redis with three Sentinels, TLS with a lab CA, scheduled backups with restore tests, failure drills (`app`, `lb`, `node`, `db`) and Prometheus/Grafana alerting. Documented against ISO 22301 and checked by a GitHub Actions pipeline (tests and ShellCheck). Known limits are listed in the repository: asynchronous replication and a two-node setup without a witness.
 **Stack:** `Docker Compose` `Flask` `HAProxy` `Keepalived` `PostgreSQL` `Redis Sentinel` `Prometheus` `Grafana` `GitHub Actions` · [Repository](https://github.com/maissahamdi047-sys/Plateforme-hebergement-HA)
 
-#### Domain Control · Active Directory pentesting lab
+#### 🏰 Domain Control · Active Directory pentesting lab
 **Need:** understand how Active Directory attack paths work and how to close them.
 **Solution:** assessment of the GOAD (Game Of Active Directory) lab, a deliberately vulnerable multi-domain environment, ending in full compromise of the `north` child domain. Ten documented findings, among them SMB signing disabled, AS-REP roasting, Kerberoasting, NTLM relay, pass-the-hash, DCSync and Golden Ticket persistence, each followed by immediate, short-term and long-term remediation.
 **Stack:** `Nmap` `NetExec` `BloodHound` `Impacket` `Responder` `Kali Linux` · [Repository](https://github.com/maissahamdi047-sys/GOAD_Lab)
 
-#### MediCare Tunis · Cloud security
+#### ☁️ MediCare Tunis · Cloud security
 **Solution:** infrastructure as code on AWS with Terraform for a small healthcare business, built for the Cloud Security course.
 **Stack:** `Terraform` `AWS`
 
@@ -210,10 +210,10 @@ flowchart LR
 
 | Lab | Scope | Stack | Links |
 |:--|:--|:--|:--|
-| **AsyncRAT analysis** | Static, dynamic and automated analysis of a live sample: sandbox detonation (VirusTotal, ANY.RUN, Hybrid Analysis, MetaDefender), packed PE analysis, process hollowing and Startup-folder persistence confirmed. Full MITRE ATT&CK mapping and detection recommendations | `Detect-It-Easy` `FLOSS` `Process Hacker` `Process Monitor` | [Repo](https://github.com/maissahamdi047-sys/AsyncRAT) · [Demo](https://github.com/maissahamdi047-sys/AsyncRAT/releases/download/v1.1.2/analyse.dynamique.mp4) |
-| **OWASP Top 10 (2021), Juice Shop** | Assessment of each of the ten vulnerability classes: attack vector, proof of exploitation, CVSS-rated impact and remediation | `Burp Suite` `Hashcat` `Gobuster` `Kali Linux` | [Repo](https://github.com/maissahamdi047-sys/Juice_shop) · [Report (PDF)](https://github.com/maissahamdi047-sys/Juice_shop/blob/main/OWASP_JuiceShop_Rapport_final.pdf) |
-| **Ransomware simulation** | Simulated attack chain (encryption, C2 server, decryption) built to study attacker mechanics for detection and response. ⚠️ Strictly academic | `Python` `Flask` `Cryptography` | Available on request |
-| **Recon, biometric access control** | LBPH facial recognition, low-light detection, AES-256 encryption of stored images and database, LSB watermarking of access logs for tamper evidence, email alerts, GDPR-aware design | `Python` `OpenCV` `Cryptography` `Tkinter` `SQLite` | [Repo](https://github.com/maissahamdi047-sys/Biometrics) |
+| 🦠 **AsyncRAT analysis** | Static, dynamic and automated analysis of a live sample: sandbox detonation (VirusTotal, ANY.RUN, Hybrid Analysis, MetaDefender), packed PE analysis, process hollowing and Startup-folder persistence confirmed. Full MITRE ATT&CK mapping and detection recommendations | `Detect-It-Easy` `FLOSS` `Process Hacker` `Process Monitor` | [Repo](https://github.com/maissahamdi047-sys/AsyncRAT) · [Demo](https://github.com/maissahamdi047-sys/AsyncRAT/releases/download/v1.1.2/analyse.dynamique.mp4) |
+| 🧃 **OWASP Top 10 (2021), Juice Shop** | Assessment of each of the ten vulnerability classes: attack vector, proof of exploitation, CVSS-rated impact and remediation | `Burp Suite` `Hashcat` `Gobuster` `Kali Linux` | [Repo](https://github.com/maissahamdi047-sys/Juice_shop) · [Report (PDF)](https://github.com/maissahamdi047-sys/Juice_shop/blob/main/OWASP_JuiceShop_Rapport_final.pdf) |
+| 🔐 **Ransomware simulation** | Simulated attack chain (encryption, C2 server, decryption) built to study attacker mechanics for detection and response. ⚠️ Strictly academic | `Python` `Flask` `Cryptography` | Available on request |
+| 👁️ **Recon, biometric access control** | LBPH facial recognition, low-light detection, AES-256 encryption of stored images and database, LSB watermarking of access logs for tamper evidence, email alerts, GDPR-aware design | `Python` `OpenCV` `Cryptography` `Tkinter` `SQLite` | [Repo](https://github.com/maissahamdi047-sys/Biometrics) |
 
 ---
 
@@ -226,10 +226,10 @@ flowchart LR
 
 | Project | Description | Stack | Links |
 |:--|:--|:--|:--|
-| **Dental Clinic Management** | Full-stack medical practice platform: patients, scheduling, invoicing, PDF reports, Stripe payments | `Symfony` `PHP` `MySQL` `Stripe` `DomPDF` | [Repo](https://github.com/maissahamdi047-sys/Dental-Clinic) · [Demo](https://github.com/maissahamdi047-sys/Dental-Clinic/releases/download/v1.2/Enregistrement.2026-06-18.212640.mp4) |
-| **Tunisco** | Tunisia tourism platform with an interactive map and booking flow | `HTML5` `CSS3` `JavaScript` | |
-| **Mars AI Assistant** | Multi-model chatbot (Groq and Gemini) with voice input and file upload | `Python` `Streamlit` `Groq` `Gemini` | [Repo](https://github.com/maissahamdi047-sys/chatbot) · [Screenshot](https://github.com/maissahamdi047-sys/chatbot/releases/download/v1.4/1750979190287.jpg) |
-| **Hangman Game** | Graphical Hangman with a full JavaFX interface, packaged with Maven | `Java` `JavaFX` `Maven` | [Repo](https://github.com/maissahamdi047-sys/Hangman_Game) · [Screenshot](https://github.com/maissahamdi047-sys/Hangman_Game/releases/tag/v1.1.3) |
+| 🦷 **Dental Clinic Management** | Full-stack medical practice platform: patients, scheduling, invoicing, PDF reports, Stripe payments | `Symfony` `PHP` `MySQL` `Stripe` `DomPDF` | [Repo](https://github.com/maissahamdi047-sys/Dental-Clinic) · [Demo](https://github.com/maissahamdi047-sys/Dental-Clinic/releases/download/v1.2/Enregistrement.2026-06-18.212640.mp4) |
+| 🗺️ **Tunisco** | Tunisia tourism platform with an interactive map and booking flow | `HTML5` `CSS3` `JavaScript` | |
+| 🤖 **Mars AI Assistant** | Multi-model chatbot (Groq and Gemini) with voice input and file upload | `Python` `Streamlit` `Groq` `Gemini` | [Repo](https://github.com/maissahamdi047-sys/chatbot) · [Screenshot](https://github.com/maissahamdi047-sys/chatbot/releases/download/v1.4/1750979190287.jpg) |
+| 🎮 **Hangman Game** | Graphical Hangman with a full JavaFX interface, packaged with Maven | `Java` `JavaFX` `Maven` | [Repo](https://github.com/maissahamdi047-sys/Hangman_Game) · [Screenshot](https://github.com/maissahamdi047-sys/Hangman_Game/releases/tag/v1.1.3) |
 
 </details>
 
@@ -237,28 +237,16 @@ flowchart LR
 
 ## Technical Skills
 
-| Category | Technologies |
+| Category | Tools |
 |:--|:--|
-| **Programming & Scripting** | <img src="https://skillicons.dev/icons?i=py,java,php,js&theme=dark" height="40" alt="Python, Java, PHP, JavaScript"/> |
-| **DevSecOps & CI/CD** | <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github&theme=dark" height="40" alt="Docker, GitHub Actions, Git, GitHub"/> <img src="https://github.com/semgrep.png?size=80" height="40" alt="Semgrep" title="Semgrep"/> <img src="https://github.com/gitleaks.png?size=80" height="40" alt="Gitleaks" title="Gitleaks"/> <img src="https://github.com/aquasecurity.png?size=80" height="40" alt="Trivy" title="Trivy"/> <img src="https://github.com/OWASP.png?size=80" height="40" alt="OWASP Dependency-Check" title="OWASP Dependency-Check"/> |
-| **SOC & Blue Team** | <img src="https://github.com/wazuh.png?size=80" height="40" alt="Wazuh" title="Wazuh"/> <img src="https://github.com/OISF.png?size=80" height="40" alt="Suricata" title="Suricata"/> <img src="https://github.com/pfsense.png?size=80" height="40" alt="pfSense" title="pfSense"/> <img src="https://github.com/TheHive-Project.png?size=80" height="40" alt="TheHive" title="TheHive"/> <img src="https://github.com/Shuffle.png?size=80" height="40" alt="Shuffle" title="Shuffle"/> <img src="https://github.com/wireshark.png?size=80" height="40" alt="Wireshark" title="Wireshark"/> |
-| **Cloud & Infrastructure as Code** | <img src="https://skillicons.dev/icons?i=terraform,aws,linux&theme=dark" height="40" alt="Terraform, AWS, Linux"/> |
-| **Network & Infrastructure Security** | <img src="https://github.com/cisco.png?size=80" height="40" alt="Cisco" title="Cisco IOS"/> <img src="https://github.com/GNS3.png?size=80" height="40" alt="GNS3" title="GNS3"/> `MPLS` `OSPF` `BGP` `HSRP` `VLAN` `AAA/RADIUS` `SNMPv3` |
-| **Offensive Security (labs)** | <img src="https://skillicons.dev/icons?i=kali&theme=dark" height="40" alt="Kali Linux"/> <img src="https://github.com/PortSwigger.png?size=80" height="40" alt="Burp Suite" title="Burp Suite"/> <img src="https://github.com/BloodHoundAD.png?size=80" height="40" alt="BloodHound" title="BloodHound"/> <img src="https://github.com/hashcat.png?size=80" height="40" alt="Hashcat" title="Hashcat"/> |
-| **Monitoring & High Availability** | <img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" height="40" alt="Prometheus, Grafana"/> <img src="https://github.com/zabbix.png?size=80" height="40" alt="Zabbix" title="Zabbix"/> <img src="https://github.com/haproxy.png?size=80" height="40" alt="HAProxy" title="HAProxy"/> |
-| **Databases & Development** | <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis,spring,nextjs,fastapi,flask,symfony&theme=dark" height="40" alt="MySQL, PostgreSQL, SQLite, Redis, Spring, Next.js, FastAPI, Flask, Symfony"/> |
-
----
-
-## Certifications & Learning Path
-
-*In preparation. None obtained yet.*
-
-| Certification | Status |
-|:--|:--|
-| RHCSA, Red Hat Certified System Administrator | In preparation |
-| AWS Certified Solutions Architect, Associate (SAA-C03) | In preparation |
-| ISO 27001 Foundation | In preparation |
+| **Programming & Scripting** | ![Python](https://img.shields.io/badge/Python-6a1b4d?style=flat-square) ![Java](https://img.shields.io/badge/Java-6a1b4d?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-6a1b4d?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-6a1b4d?style=flat-square) |
+| **DevSecOps & CI/CD** | ![Docker](https://img.shields.io/badge/Docker-6a1b4d?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-6a1b4d?style=flat-square) ![Git](https://img.shields.io/badge/Git-6a1b4d?style=flat-square) ![Semgrep](https://img.shields.io/badge/Semgrep-6a1b4d?style=flat-square) ![Gitleaks](https://img.shields.io/badge/Gitleaks-6a1b4d?style=flat-square) ![Trivy](https://img.shields.io/badge/Trivy-6a1b4d?style=flat-square) ![OWASP Dependency-Check](https://img.shields.io/badge/OWASP_Dependency--Check-6a1b4d?style=flat-square) |
+| **SOC & Blue Team** | ![Wazuh](https://img.shields.io/badge/Wazuh-6a1b4d?style=flat-square) ![Suricata](https://img.shields.io/badge/Suricata-6a1b4d?style=flat-square) ![pfSense](https://img.shields.io/badge/pfSense-6a1b4d?style=flat-square) ![TheHive](https://img.shields.io/badge/TheHive-6a1b4d?style=flat-square) ![Shuffle](https://img.shields.io/badge/Shuffle-6a1b4d?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-6a1b4d?style=flat-square) |
+| **Cloud & Infrastructure as Code** | ![Terraform](https://img.shields.io/badge/Terraform-6a1b4d?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-6a1b4d?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-6a1b4d?style=flat-square) |
+| **Network & Infrastructure Security** | ![Cisco IOS](https://img.shields.io/badge/Cisco_IOS-6a1b4d?style=flat-square) ![GNS3](https://img.shields.io/badge/GNS3-6a1b4d?style=flat-square) ![MPLS](https://img.shields.io/badge/MPLS-6a1b4d?style=flat-square) ![OSPF](https://img.shields.io/badge/OSPF-6a1b4d?style=flat-square) ![BGP](https://img.shields.io/badge/BGP-6a1b4d?style=flat-square) ![HSRP](https://img.shields.io/badge/HSRP-6a1b4d?style=flat-square) ![VLAN](https://img.shields.io/badge/VLAN-6a1b4d?style=flat-square) ![AAA/RADIUS](https://img.shields.io/badge/AAA%2FRADIUS-6a1b4d?style=flat-square) ![SNMPv3](https://img.shields.io/badge/SNMPv3-6a1b4d?style=flat-square) |
+| **Offensive Security (labs)** | ![Kali Linux](https://img.shields.io/badge/Kali_Linux-6a1b4d?style=flat-square) ![Nmap](https://img.shields.io/badge/Nmap-6a1b4d?style=flat-square) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-6a1b4d?style=flat-square) ![BloodHound](https://img.shields.io/badge/BloodHound-6a1b4d?style=flat-square) ![Impacket](https://img.shields.io/badge/Impacket-6a1b4d?style=flat-square) ![Hashcat](https://img.shields.io/badge/Hashcat-6a1b4d?style=flat-square) |
+| **Monitoring & High Availability** | ![Prometheus](https://img.shields.io/badge/Prometheus-6a1b4d?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-6a1b4d?style=flat-square) ![Zabbix](https://img.shields.io/badge/Zabbix-6a1b4d?style=flat-square) ![HAProxy](https://img.shields.io/badge/HAProxy-6a1b4d?style=flat-square) |
+| **Databases & Development** | ![MySQL](https://img.shields.io/badge/MySQL-6a1b4d?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-6a1b4d?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-6a1b4d?style=flat-square) ![Redis](https://img.shields.io/badge/Redis-6a1b4d?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6a1b4d?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-6a1b4d?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-6a1b4d?style=flat-square) ![Flask](https://img.shields.io/badge/Flask-6a1b4d?style=flat-square) ![Symfony](https://img.shields.io/badge/Symfony-6a1b4d?style=flat-square) |
 
 ---
 
@@ -281,6 +269,6 @@ I am looking for a **PFE internship (2026–2027)** in **DevSecOps, SOC / Blue T
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-d46a9f?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maissa-hamdi-04a75a390)
 [![Email](https://img.shields.io/badge/Send_an_Email-c2185b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maissahamdi047@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c2185b,50:6a1b4d,100:1a0b2e&height=90&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c2185b,50:6a1b4d,100:1a0b2e&height=90&section=footer&animation=fadeIn" width="100%" alt=""/>
 
 </div>
