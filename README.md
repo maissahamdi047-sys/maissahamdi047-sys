@@ -1,10 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=220&section=header&text=Maissa%20Hamdi&fontSize=54&fontColor=ffffff&fontAlignY=40&desc=Cybersecurity%20Engineering%20Student%20%C2%B7%20DevSecOps%20%C2%B7%20SOC%20%C2%B7%20Network%20Security&descSize=16&descAlignY=62" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=230&section=header&text=Maissa%20Hamdi&fontSize=54&fontColor=ffffff&fontAlignY=40&desc=Cybersecurity%20Engineering%20Student&descSize=20&descAlignY=62" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=D46A9F&background=1A0B2E00&center=true&vCenter=true&width=780&height=45&lines=I+build+secure+pipelines;I+build+detection+labs+that+turn+alerts+into+action;I+design+segmented%2C+resilient+networks;Open+to+a+PFE+internship+2026-2027" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=D46A9F&background=1A0B2E00&center=true&vCenter=true&width=780&height=45&lines=I+secure+code+before+it+ships;I+turn+alerts+into+investigations;I+design+networks+that+survive+failure;Open+to+a+PFE+internship+2026-2027" alt="Typing animation"/>
 
 <br/>
+
+![DevSecOps](https://img.shields.io/badge/DevSecOps-6a1b4d?style=flat-square)
+![SOC](https://img.shields.io/badge/SOC_%2F_Blue_Team-6a1b4d?style=flat-square)
+![Network Security](https://img.shields.io/badge/Network_Security-6a1b4d?style=flat-square)
+![Cloud](https://img.shields.io/badge/Cloud_Security-6a1b4d?style=flat-square)
+![PFE](https://img.shields.io/badge/PFE_2026--2027-open-C2185B?style=flat-square)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-D46A9F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maissa-hamdi-04a75a390)
 [![Email](https://img.shields.io/badge/Email-C2185B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maissahamdi047@gmail.com)
@@ -13,24 +19,21 @@
 
 ---
 
-## 👋 About me
+## 👋 At a glance
 
-I'm a cybersecurity engineering student at **TEK-UP University** (Tunis), specialised in **Computer Systems & Network Security**. I like projects where security is part of the design from day one, not a patch added at the end.
-
-- 🔐 **Now:** securing a CI/CD pipeline (King Shopping) and designing banking network architecture as an intern at **BIAT Innovation & Technology**
-- 🎯 **Looking for:** a **PFE internship (2026-2027)** in DevSecOps, SOC / Blue Team or Network & Cloud Security
-- 🌍 **Languages:** Arabic (native) · French · English
+| | |
+|:---|:---|
+| 🎓 **Studying** | Cybersecurity Engineering (Computer Systems & Network Security), TEK-UP University, Tunis |
+| 💼 **Working at** | BIAT Innovation & Technology: network architecture for banking infrastructure (since Jul 2025) |
+| 🔨 **Building** | A DevSecOps pipeline for an e-commerce platform (King Shopping) |
+| 🎯 **Looking for** | A **PFE internship (2026-2027)** in DevSecOps, SOC / Blue Team or Network & Cloud Security |
+| 🌍 **Languages** | Arabic (native) · French · English |
 
 > *Security is a habit built into every commit, every packet path and every alert.*
 
 ---
 
-## 🧭 What I do
-
-| 🛠️ Shift left | 🔭 Detect early | ⚡ Respond fast |
-|:---|:---|:---|
-| SAST, secret and dependency scans, container scanning inside CI/CD | Segmented networks, IDS/IPS and SIEM with monitored zones | Alerts become cases and automated actions |
-| `GitHub Actions` `Semgrep` `Gitleaks` `Trivy` | `pfSense` `Suricata` `Wazuh` | `TheHive` `Shuffle` |
+## 🧭 How I work
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#1a0b2e','primaryTextColor':'#ffffff','primaryBorderColor':'#c2185b','lineColor':'#d46a9f'}}}%%
@@ -43,20 +46,74 @@ flowchart LR
     style G fill:#c2185b,stroke:#d46a9f,color:#fff
 ```
 
+| 🛠️ Shift left | 🔭 Detect early | ⚡ Respond fast |
+|:---|:---|:---|
+| Security checks run inside the CI/CD pipeline, on every commit | Segmented networks with monitored zones | Alerts become cases and automated actions |
+| `Semgrep` `Gitleaks` `Trivy` | `Suricata` `Wazuh` `pfSense` | `TheHive` `Shuffle` |
+
 ---
 
 ## 🗂️ Featured projects
 
-*Presented like case files: objective, approach, stack.*
+### 🛡️ Open SOC · *Blue Team* · ✅ validated
+> **Problem:** how do you go from a network alert to a handled incident?
+> **Solution:** a segmented WAN/LAN/DMZ lab where pfSense/Suricata and Wazuh detect, Shuffle automates and TheHive tracks cases, tested with controlled attack simulations.
 
-| Project | What it does | Stack | Links |
-|:---|:---|:---|:---|
-| 🛒 **King Shopping**<br/>`DevSecOps` · *in progress* | E-commerce platform with security built into the pipeline: SAST, secret scanning, dependency analysis and container scanning on a self-hosted runner. | Spring Boot, Next.js, FastAPI, MySQL, Docker, Trivy, Semgrep, Gitleaks | — |
-| 🛡️ **Open SOC**<br/>`Blue Team` | Segmented WAN/LAN/DMZ lab linking pfSense/Suricata, Wazuh, Shuffle and TheHive. Validated with controlled attack simulations, from detection to case handling. | pfSense, Suricata, Wazuh, TheHive, Shuffle, Kali | [Repo](https://github.com/maissahamdi047-sys/SOC) · [Demo](https://github.com/maissahamdi047-sys/SOC/releases/download/v1.1.1/soc.mp4) |
-| 🐍 **PyHunter**<br/>`Detection` | Python CLI that triages PCAP/PCAPNG, auth logs and EVTX/XML with YAML rules (port scan, brute force, suspicious DNS), ATT&CK mapping, JSON/HTML reports and optional VirusTotal enrichment. | Python, Scapy, YAML, pytest | [Repo](https://github.com/maissahamdi047-sys/PyHunter) |
-| 🌐 **Backbone**<br/>`Networks` | Secure, redundant link between headquarters and a branch: MPLS/VRF with MP-BGP, redundant LAN (HSRP, EtherChannel, OSPF), Zabbix monitoring and access control. | GNS3, Cisco IOS, MPLS, OSPF, Zabbix | [Repo](https://github.com/maissahamdi047-sys/Network-Architecture-and-Security) |
-| 🏗️ **Always-On**<br/>`High availability` | Two-VM platform that keeps two applications available when a node fails: HAProxy/Keepalived, PostgreSQL replication, Redis Sentinel, Prometheus/Grafana. | Docker Compose, Flask, HAProxy, PostgreSQL, Grafana | [Repo](https://github.com/maissahamdi047-sys/Plateforme-hebergement-HA) |
-| 🖥️ **Domain Control**<br/>`Active Directory` | Authorised GOAD lab: enumeration, authentication weaknesses, attack-path analysis and remediation. | BloodHound, Impacket, Kali | [Repo](https://github.com/maissahamdi047-sys/GOAD_Lab) |
+`pfSense` `Suricata` `Wazuh` `TheHive` `Shuffle` `Kali` · [Repo](https://github.com/maissahamdi047-sys/SOC) · [Demo video](https://github.com/maissahamdi047-sys/SOC/releases/download/v1.1.1/soc.mp4)
+
+### 🛒 King Shopping · *DevSecOps* · 🚧 in progress
+> **Problem:** security checks that come too late are expensive.
+> **Solution:** an e-commerce platform whose GitHub Actions pipeline (self-hosted runner) runs SAST, secret scanning, dependency analysis and container scanning on every change.
+
+`Spring Boot` `Next.js` `FastAPI` `MySQL` `Docker` `Trivy` `Semgrep` `Gitleaks`
+
+### 🐍 PyHunter · *Detection* · ✅ complete
+> **Problem:** triaging network and host artifacts by hand is slow.
+> **Solution:** a Python CLI that reads PCAP/PCAPNG, auth logs and EVTX/XML, applies YAML rules (port scan, brute force, suspicious DNS), maps findings to MITRE ATT&CK and exports JSON/HTML reports, with optional VirusTotal enrichment.
+
+`Python` `Scapy` `YAML` `pytest` · [Repo](https://github.com/maissahamdi047-sys/PyHunter)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌐 Backbone · *Networks*
+HQ and branch connected securely and redundantly: MPLS/VRF with MP-BGP, redundant LAN (HSRP, EtherChannel, OSPF), Zabbix monitoring, access control.
+
+`GNS3` `Cisco IOS` `OSPF` `Zabbix`
+[Repo](https://github.com/maissahamdi047-sys/Network-Architecture-and-Security)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🏗️ Always-On · *High availability*
+Two applications that stay up when a node fails: HAProxy/Keepalived, PostgreSQL replication, Redis Sentinel, Prometheus/Grafana.
+
+`Docker Compose` `HAProxy` `PostgreSQL` `Grafana`
+[Repo](https://github.com/maissahamdi047-sys/Plateforme-hebergement-HA)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🖥️ Domain Control · *Active Directory*
+Authorised GOAD lab: enumeration, authentication weaknesses, attack-path analysis, then remediation.
+
+`BloodHound` `Impacket` `Kali`
+[Repo](https://github.com/maissahamdi047-sys/GOAD_Lab)
+
+</td>
+<td width="50%" valign="top">
+
+#### ☁️ MediCare Tunis · *Cloud security*
+Infrastructure as code on AWS with Terraform for a small healthcare business, built for the Cloud Security course.
+
+`Terraform` `AWS`
+
+</td>
+</tr>
+</table>
 
 ### 🔬 Research lab
 
@@ -89,7 +146,7 @@ flowchart LR
 
 | Area | Tools |
 |:---|:---|
-| **DevSecOps** | `Docker` `GitHub Actions` `Trivy` `Semgrep` `Gitleaks` `Red Hat` |
+| **DevSecOps** | `Docker` `GitHub Actions` `Trivy` `Semgrep` `Gitleaks` `Terraform` |
 | **SOC / Blue Team** | `pfSense` `Suricata` `Wazuh` `TheHive` `Shuffle` |
 | **Offensive (lab)** | `Kali Linux` `Burp Suite` `BloodHound` `Impacket` `OWASP` |
 | **Network & Cloud** | `Cisco IOS` `GNS3` `Zabbix` `AWS` |
@@ -100,6 +157,7 @@ flowchart LR
 ## 💼 Experience
 
 **Network Architecture Design Intern** · BIAT Innovation & Technology · La Goulette, Tunisia (hybrid) · *Jul 2025 → present*
+
 Collapsed Core design for banking infrastructure:
 - **Segmentation:** VLAN-based separation of services
 - **Hardening:** ACLs and traffic-filtering policies
@@ -116,15 +174,11 @@ Collapsed Core design for banking infrastructure:
 <img src="https://github-readme-stats.vercel.app/api?username=maissahamdi047-sys&show_icons=true&hide_border=true&count_private=true&bg_color=1a0b2e&title_color=D46A9F&icon_color=C2185B&text_color=FFFFFF&ring_color=C2185B" width="48%"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maissahamdi047-sys&layout=compact&hide_border=true&langs_count=8&bg_color=1a0b2e&title_color=D46A9F&text_color=FFFFFF" width="48%"/>
 
-</div>
-
----
-
-<div align="center">
+<br/><br/>
 
 ## 🤝 Let's connect
 
-I'm looking for a **PFE internship (2026-2027)** in **DevSecOps · SOC · Network Security**.
+Looking for a **PFE internship (2026-2027)** in **DevSecOps · SOC · Network Security**.
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-D46A9F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maissa-hamdi-04a75a390) [![Email](https://img.shields.io/badge/Send_an_Email-C2185B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maissahamdi047@gmail.com)
 
