@@ -1,253 +1,266 @@
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1a0b2e,60:6a1b4d,100:c2185b&height=190&section=header&text=Maissa%20Hamdi&fontSize=46&fontColor=ffffff&fontAlign=26&fontAlignY=42&desc=Cybersecurity%20Engineering%20Student&descSize=18&descAlign=26&descAlignY=64&animation=fadeIn" width="100%" alt="Maissa Hamdi, Cybersecurity Engineering Student"/>
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=17&pause=1500&color=D46A9F&vCenter=true&width=520&height=32&lines=DevSecOps+%26+CI%2FCD;SOC+%2F+Blue+Team;Network+Security;Cloud+Security;Security+Automation" alt="DevSecOps and CI/CD, SOC / Blue Team, Network Security, Cloud Security, Security Automation"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1A0B2E,45:2A1030,75:6A1B4D,100:D46A9F&height=190&section=header&text=Maissa%20Hamdi&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20Engineering%20Student&descSize=17&descAlignY=62&animation=fadeIn" width="100%" alt="Maissa Hamdi — Cybersecurity Engineering Student" />
 
-TEK-UP University, Tunis · **Open to a PFE internship, 2026–2027**
+### Cybersecurity Engineering | DevSecOps | SOC / Blue Team | Network & Cloud Security
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-d46a9f?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maissa-hamdi-04a75a390)
-[![Email](https://img.shields.io/badge/Email-c2185b?style=flat-square&logo=gmail&logoColor=white)](mailto:maissahamdi047@gmail.com)
-![PFE 2026-2027](https://img.shields.io/badge/PFE_2026--2027-open_to_offers-6a1b4d?style=flat-square)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1600&color=D46A9F&center=true&vCenter=true&width=620&height=34&lines=Building+security+into+the+delivery+pipeline;Turning+security+signals+into+actionable+detections;Designing+resilient%2C+segmented+networks;Exploring+cloud+security+with+Terraform" alt="Areas of interest: DevSecOps, detection engineering, network and cloud security" />
 
-<sub>[About](#about) · [Focus](#focus) · [Experience](#education--experience) · [Projects](#selected-projects) · [Labs](#research--labs) · [Stack](#stack) · [Learning](#learning--certifications) · [Activity](#activity) · [Contact](#contact)</sub>
+<a href="mailto:maissahamdi047@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-C2185B?style=flat-square&logo=gmail&logoColor=white" alt="Email Maissa" /></a>
+<a href="https://www.linkedin.com/in/maissa-hamdi-04a75a390"><img src="https://img.shields.io/badge/LinkedIn-Connect-6A1B4D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+<img src="https://img.shields.io/badge/PFE%202026%E2%80%932027-Open%20to%20opportunities-D46A9F?style=flat-square&logo=checkmarx&logoColor=white" alt="Available for a PFE internship in 2026–2027" />
+<img src="https://img.shields.io/badge/Tunisia-TEK--UP%20University-2A1030?style=flat-square" alt="TEK-UP University, Tunisia" />
 
----
+[About](#-profile) &nbsp;·&nbsp; [Featured work](#-featured-work) &nbsp;·&nbsp; [Toolkit](#-technology-toolkit) &nbsp;·&nbsp; [Contact](#-lets-connect)
 
-## About
-
-I study cybersecurity engineering, with a focus on computer systems and network security.
-
-I like security that is built in rather than added later: in the pipeline, in the network design and in the alerting. I document each project with its architecture, its tools and how it was validated.
-
-> *Security is a habit built into every commit, every packet path and every alert.*
+</div>
 
 ---
 
-## Focus
+## ◈ Profile
 
-**DevSecOps**
-Security checks that run on every push: SAST, secret scanning, dependency and container scanning.
+I’m a **Cybersecurity Engineering student at TEK-UP University** focused on building practical security across software delivery, security operations, networks, and cloud infrastructure. I enjoy turning designs into working labs and documenting how they behave—from a hardened CI pipeline to a detection workflow or segmented network.
 
-**SOC / Blue Team**
-From network alert to handled case: detection, SIEM, case management and SOAR automation.
+**Currently looking for:** a **PFE internship for 2026–2027** in **DevSecOps, SOC / Blue Team, Network Security, or Cloud Security**.
 
-**Network Security**
-Segmented, redundant and monitored networks: VLANs, ACLs, dynamic routing, MPLS, AAA.
-
-**Cloud & Automation**
-Infrastructure as code with Terraform on AWS, and scripts that turn findings into actions.
-
----
-
-## Education & Experience
-
-**Cybersecurity Engineering** (Computer Systems & Network Security)
-TEK-UP University, Tunis
-
-**Network Architecture Design Intern, Banking Infrastructure**
-BIAT Innovation & Technology · La Goulette, Tunisia (hybrid) · Jul 2025 – present
-
-Design and securing of a bank network using the Collapsed Core approach.
-
-- Critical services isolated with **VLANs**
-- **ACLs** and traffic-filtering policies
-- **OSPF** and **BGP** for inter-site connectivity
-- **HSRP**, EtherChannel and Spanning Tree for availability
-- **DHCP** deployment
-
-Languages: Arabic (native) · French (B2) · English (B2)
+<table>
+<tr>
+<td width="25%" align="center"><b>01 · BUILD</b><br/>Secure delivery<br/><sub>DevSecOps & CI/CD</sub></td>
+<td width="25%" align="center"><b>02 · DETECT</b><br/>Operational visibility<br/><sub>SOC & Blue Team</sub></td>
+<td width="25%" align="center"><b>03 · DEFEND</b><br/>Resilient connectivity<br/><sub>Network security</sub></td>
+<td width="25%" align="center"><b>04 · AUTOMATE</b><br/>Repeatable infrastructure<br/><sub>Cloud & IaC</sub></td>
+</tr>
+</table>
 
 ---
 
-## Selected Projects
+## ✦ Featured work
 
-### Open SOC
-*Security operations · validated · team project with Aymen Reguigui, 2025–2026*
+A selection of hands-on engineering projects, labs, and team work. Status labels describe each project's state; tools are listed only where documented.
 
-An open-source SOC in a segmented WAN/LAN/DMZ lab. Suricata IDS/IPS runs on pfSense, Wazuh provides SIEM/EDR with file integrity monitoring, and Shuffle workflows open cases in TheHive. Validated with Nmap scans and SSH brute force (Hydra) against a DVWA target, traced from detection to case.
+### 01 / King Shopping — Security built into delivery
 
-**Contribution:** deployed the full stack and validated it end to end.
-**Stack:** `pfSense` `Suricata` `Wazuh` `TheHive` `Shuffle` `DVWA` `Kali Linux` `VMware`
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Inter, Segoe UI, sans-serif','fontSize':'14px','primaryColor':'#2a1030','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f'}}}%%
-flowchart LR
-    A("Kali<br/>Nmap · Hydra"):::base --> B("pfSense + Suricata<br/>WAN · LAN · DMZ"):::core --> C("Wazuh<br/>alerts"):::core --> D("Shuffle"):::key --> E("TheHive<br/>cases"):::key
-    classDef base fill:#2a1030,stroke:#d46a9f,color:#ffffff;
-    classDef core fill:#6a1b4d,stroke:#d46a9f,color:#ffffff;
-    classDef key fill:#1a0b2e,stroke:#c2185b,stroke-width:2px,color:#ffffff;
-```
-
-[Repository](https://github.com/maissahamdi047-sys/SOC) · [Demo](https://github.com/maissahamdi047-sys/SOC/releases/download/v1.1.1/soc.mp4) · [Report (PDF)](https://github.com/maissahamdi047-sys/SOC/blob/main/rapport_soc_maissaaymen.pdf)
-
-<br/>
-
-### King Shopping
-*DevSecOps CI/CD · in progress*
-
-A full-stack e-commerce platform with security built into delivery. A GitHub Actions pipeline on a self-hosted runner runs backend tests, Semgrep (SAST), Gitleaks (secrets), OWASP Dependency-Check (SCA) and Trivy (container scan) on every push, then builds a hardened multi-stage Docker image.
-
-**Contribution:** designed and hardened the CI/CD pipeline.
-**Stack:** `Spring Boot` `Next.js` `FastAPI` `MySQL` `Docker` `GitHub Actions`
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Inter, Segoe UI, sans-serif','fontSize':'14px','primaryColor':'#2a1030','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f'}}}%%
-flowchart LR
-    P("Push"):::base --> T("Tests"):::base --> S1("Semgrep"):::core --> S2("Gitleaks"):::core --> S3("Dependency-<br/>Check"):::core --> K("Docker<br/>build"):::base --> S4("Trivy"):::core --> H("Hardened<br/>image"):::key
-    classDef base fill:#2a1030,stroke:#d46a9f,color:#ffffff;
-    classDef core fill:#6a1b4d,stroke:#d46a9f,color:#ffffff;
-    classDef key fill:#1a0b2e,stroke:#c2185b,stroke-width:2px,color:#ffffff;
-```
-
-<br/>
-
-### PyHunter
-*Python security analysis · complete*
-
-A Python CLI that reads PCAP/PCAPNG captures, Unix authentication logs and Windows EVTX/XML events, applies editable YAML detection rules (port scan, SSH/RDP brute force, high-entropy DNS) and maps findings to MITRE ATT&CK. It exports HTML and JSON reports, with optional VirusTotal enrichment. Containment scripts are generated as dry runs and applied only on explicit request.
-
-**Quality:** automated tests with `pytest`.
-**Stack:** `Python` `Scapy` `YAML` `pytest`
-
-[Repository](https://github.com/maissahamdi047-sys/PyHunter)
-
-<br/>
-
-### Backbone
-*Network architecture & security · complete · team project with Aymen Reguigui, 2025–2026*
-
-A multi-site network designed in GNS3: an IP/MPLS backbone (LDP, VRF, MP-BGP) linking a headquarters and two branches, a redundant HQ LAN (VLAN trunking, VTP, EtherChannel, HSRP, OSPF, DHCP) and a security and monitoring layer. Security uses AAA/RADIUS, an extended ACL restricting SSH to two administrators, SNMPv3, Syslog and NTP. Zabbix and IP SLA measure latency, jitter and loss. Failover and connectivity were tested.
-
-**Stack:** `GNS3` `Cisco IOS` `MPLS` `OSPF` `Zabbix` `VMware`
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Inter, Segoe UI, sans-serif','fontSize':'14px','primaryColor':'#2a1030','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f'}}}%%
-flowchart LR
-    H("Headquarters<br/>HSRP · OSPF"):::base --> C("IP/MPLS backbone<br/>LDP · VRF · MP-BGP"):::core --> B("Two branches"):::base
-    Z("Zabbix · SNMPv3<br/>AAA · Syslog · NTP"):::key -.-> C
-    classDef base fill:#2a1030,stroke:#d46a9f,color:#ffffff;
-    classDef core fill:#6a1b4d,stroke:#d46a9f,color:#ffffff;
-    classDef key fill:#1a0b2e,stroke:#c2185b,stroke-width:2px,color:#ffffff;
-```
-
-[Repository](https://github.com/maissahamdi047-sys/Network-Architecture-and-Security) · [Report (PDF)](https://github.com/maissahamdi047-sys/Network-Architecture-and-Security/blob/main/mpls_1.pdf)
-
-<br/>
-
-### MediCare Tunis
-*Cloud security · complete · Cloud Security course*
-
-Infrastructure as code on AWS with Terraform for a small healthcare business.
-
-**Stack:** `Terraform` `AWS`
-
-<!-- TODO: list only the AWS resources that exist in the Terraform code, and add the repository link. -->
-
-<br/>
-
-### Always-On
-*High availability platform · complete*
-
-Two applications (a help desk and a shop) kept available across two VMs behind a keepalived virtual IP and HAProxy. PostgreSQL 16 streaming replication fails over automatically in about 10 s, Redis runs with three Sentinels, and TLS uses a lab CA. Backups are restore-tested, failure drills cover `app`, `lb`, `node` and `db`, and Prometheus/Grafana handle alerting. Documented against ISO 22301 and checked in CI (tests, ShellCheck). Known limits are listed in the repository: asynchronous replication and no witness node.
-
-**Stack:** `Docker Compose` `Flask` `HAProxy` `Keepalived` `PostgreSQL` `Redis Sentinel` `Prometheus` `Grafana` `GitHub Actions`
-
-[Repository](https://github.com/maissahamdi047-sys/Plateforme-hebergement-HA)
-
-<br/>
-
-### Domain Control
-*Active Directory pentesting lab · complete*
-
-Assessment of the GOAD lab, a deliberately vulnerable multi-domain environment, ending in full compromise of the `north` child domain. Ten documented findings (SMB signing disabled, AS-REP roasting, Kerberoasting, NTLM relay, pass-the-hash, DCSync, Golden Ticket persistence and more), each with immediate, short-term and long-term remediation.
-
-**Stack:** `Nmap` `NetExec` `BloodHound` `Impacket` `Responder` `Kali Linux`
-
-[Repository](https://github.com/maissahamdi047-sys/GOAD_Lab)
-
----
-
-## Research & Labs
-
-*Authorised, isolated environments only.*
-
-**AsyncRAT analysis**
-Static, dynamic and automated analysis of a live sample, with sandbox detonation, packed PE analysis, and process hollowing and Startup-folder persistence confirmed. Full MITRE ATT&CK mapping and detection recommendations.
-[Repository](https://github.com/maissahamdi047-sys/AsyncRAT) · [Demo](https://github.com/maissahamdi047-sys/AsyncRAT/releases/download/v1.1.2/analyse.dynamique.mp4)
-
-**OWASP Top 10 (2021) on Juice Shop**
-Each of the ten classes assessed with attack vector, proof of exploitation, CVSS-rated impact and remediation.
-[Repository](https://github.com/maissahamdi047-sys/Juice_shop) · [Report (PDF)](https://github.com/maissahamdi047-sys/Juice_shop/blob/main/OWASP_JuiceShop_Rapport_final.pdf)
-
-**Recon, biometric access control**
-LBPH facial recognition, low-light detection, AES-256 encryption of stored images and database, LSB watermarking of access logs, email alerts, GDPR-aware design.
-[Repository](https://github.com/maissahamdi047-sys/Biometrics)
-
-**Ransomware simulation** (strictly academic)
-Simulated chain of encryption, C2 server and decryption, built to study attacker mechanics for detection and response. Available on request.
+<table>
+<tr>
+<td width="72%">
+<b>Full-stack commerce · DevSecOps CI/CD</b><br/><br/>
+A full-stack e-commerce platform with security checks integrated into its delivery pipeline. The documented workflow runs backend tests and Semgrep, Gitleaks, OWASP Dependency-Check, and Trivy alongside Docker build and GitHub Actions on a self-hosted runner.<br/><br/>
+<b>Contribution</b> · Designed and hardened the CI/CD pipeline.<br/>
+<b>Technology</b> · Spring Boot · Next.js · FastAPI · MySQL · Docker · GitHub Actions · Semgrep · Gitleaks · Trivy
+</td>
+<td width="28%" align="center">
+<img src="https://img.shields.io/badge/STATUS-In%20progress-D46A9F?style=flat-square" alt="In progress" /><br/><br/>
+<a href="https://github.com/maissahamdi047-sys/king-shopping"><img src="https://img.shields.io/badge/Repository-View%20project-2A1030?style=for-the-badge&logo=github&logoColor=white" alt="King Shopping repository (private)" /></a><br/><sub>Repository access may be restricted.</sub>
+</td>
+</tr>
+</table>
 
 <details>
-<summary><b>Development projects</b></summary>
+<summary><b>Pipeline view</b></summary>
 
-<br/>
-
-**Dental Clinic Management**: patients, scheduling, invoicing, PDF reports and Stripe payments. `Symfony` `PHP` `MySQL` `Stripe` `DomPDF`
-[Repository](https://github.com/maissahamdi047-sys/Dental-Clinic) · [Demo](https://github.com/maissahamdi047-sys/Dental-Clinic/releases/download/v1.2/Enregistrement.2026-06-18.212640.mp4)
-
-**Tunisco**: Tunisia tourism platform with an interactive map and booking flow. `HTML5` `CSS3` `JavaScript`
-
-**Mars AI Assistant**: multi-model chatbot (Groq and Gemini) with voice input and file upload. `Python` `Streamlit` `Groq` `Gemini`
-[Repository](https://github.com/maissahamdi047-sys/chatbot) · [Screenshot](https://github.com/maissahamdi047-sys/chatbot/releases/download/v1.4/1750979190287.jpg)
-
-**Hangman Game**: JavaFX interface packaged with Maven. `Java` `JavaFX` `Maven`
-[Repository](https://github.com/maissahamdi047-sys/Hangman_Game) · [Screenshot](https://github.com/maissahamdi047-sys/Hangman_Game/releases/tag/v1.1.3)
+```mermaid
+flowchart LR
+    A[Push] --> B[Backend tests] --> C[Semgrep SAST] --> D[Gitleaks]
+    D --> E[OWASP Dependency-Check] --> F[Docker build] --> G[Trivy scan]
+    G --> H[GitHub Actions runner]
+```
 
 </details>
 
+### 02 / Open SOC — From network signal to case
+
+<table>
+<tr>
+<td width="72%">
+<b>Segmented WAN / LAN / DMZ · Team project</b><br/><br/>
+An open-source SOC lab combining Suricata on pfSense, Wazuh SIEM/EDR and file-integrity monitoring, and Shuffle workflows that open cases in TheHive. The stack was deployed and validated end to end in a VMware lab.<br/><br/>
+<b>Contribution</b> · Deployed and validated the complete SOC workflow.<br/>
+<b>Technology</b> · pfSense · Suricata · Wazuh · Shuffle · TheHive · VMware
+</td>
+<td width="28%" align="center">
+<img src="https://img.shields.io/badge/STATUS-Validated-6A1B4D?style=flat-square" alt="Validated" /><br/><br/>
+<a href="https://github.com/maissahamdi047-sys/SOC"><img src="https://img.shields.io/badge/Repository-Explore-2A1030?style=for-the-badge&logo=github&logoColor=white" alt="Open SOC repository" /></a><br/><br/>
+<a href="https://github.com/maissahamdi047-sys/SOC/releases/download/v1.1.1/soc.mp4">▶ Demo</a> · <a href="https://github.com/maissahamdi047-sys/SOC">Project files</a>
+</td>
+</tr>
+</table>
+
+```mermaid
+flowchart LR
+    A[Lab traffic] --> B[pfSense + Suricata]
+    B --> C[Wazuh alerts]
+    C --> D[Shuffle workflow]
+    D --> E[TheHive case]
+```
+
+### 03 / PyHunter — Explainable security analysis
+
+<table>
+<tr>
+<td width="72%">
+<b>Python CLI · Detection & incident reporting</b><br/><br/>
+Analyzes PCAP/PCAPNG captures, Unix authentication logs, and Windows EVTX/XML events. YAML rules detect configured patterns such as port scans, SSH/RDP brute force, and high-entropy DNS; output includes HTML/JSON reports and SOAR-oriented artifacts. VirusTotal enrichment is optional, with caching and offline support.<br/><br/>
+<b>Contribution</b> · Built a file-based analysis workflow with configurable detections and report generation.<br/>
+<b>Technology</b> · Python · Scapy · YAML · pytest
+</td>
+<td width="28%" align="center">
+<img src="https://img.shields.io/badge/STATUS-Complete-6A1B4D?style=flat-square" alt="Complete" /><br/><br/>
+<a href="https://github.com/maissahamdi047-sys/PyHunter"><img src="https://img.shields.io/badge/Repository-Explore-2A1030?style=for-the-badge&logo=github&logoColor=white" alt="PyHunter repository" /></a>
+</td>
+</tr>
+</table>
+
+```mermaid
+flowchart LR
+    A[PCAP · auth logs · EVTX/XML] --> B[Parse & normalize]
+    B --> C[YAML rules + detectors]
+    C --> D[Optional enrichment]
+    D --> E[HTML · JSON · SOAR artifacts]
+```
+
+### 04 / Backbone — Multi-site network architecture
+
+<table>
+<tr>
+<td width="72%">
+<b>Network architecture & security · Team project</b><br/><br/>
+A GNS3 multi-site design with an IP/MPLS backbone (LDP, VRF, MP-BGP), a redundant headquarters LAN, and two branches. The documented design includes VLAN trunking, EtherChannel, HSRP, OSPF, DHCP, AAA, Syslog, NTP, and Zabbix monitoring.<br/><br/>
+<b>Contribution</b> · Team design and implementation of the network lab.<br/>
+<b>Technology</b> · GNS3 · Cisco IOS · MPLS · OSPF · Zabbix · VMware
+</td>
+<td width="28%" align="center">
+<img src="https://img.shields.io/badge/STATUS-Complete-6A1B4D?style=flat-square" alt="Complete" /><br/><br/>
+<a href="https://github.com/maissahamdi047-sys/Network-Architecture-and-Security"><img src="https://img.shields.io/badge/Repository-Explore-2A1030?style=for-the-badge&logo=github&logoColor=white" alt="Backbone repository" /></a><br/><br/>
+<a href="https://github.com/maissahamdi047-sys/Network-Architecture-and-Security/blob/main/mpls_1.pdf">Project report (PDF)</a>
+</td>
+</tr>
+</table>
+
+### 05 / MediCare Tunis — AWS infrastructure as code
+
+<table>
+<tr>
+<td width="72%">
+<b>Cloud security · Terraform</b><br/><br/>
+Terraform project for a small healthcare-business environment. The code defines a VPC with public and private subnets, web and internal-application EC2 instances, S3 storage, encryption, IAM controls, CloudTrail, and CloudWatch monitoring. The edge configuration includes an Application Load Balancer and AWS WAF; CloudFront, GuardDuty, AWS Config, Security Hub, Inspector, and AWS Backup are configurable options in the code, not assumed to be enabled in every deployment.<br/><br/>
+<b>Contribution</b> · Infrastructure design and security controls expressed as Terraform.<br/>
+<b>Technology</b> · Terraform · AWS
+</td>
+<td width="28%" align="center">
+<img src="https://img.shields.io/badge/STATUS-Complete-6A1B4D?style=flat-square" alt="Complete" /><br/><br/>
+<a href="https://github.com/maissahamdi047-sys/Terraform_AWS_MediCare_Tunis"><img src="https://img.shields.io/badge/Repository-Explore-2A1030?style=for-the-badge&logo=github&logoColor=white" alt="MediCare Tunis Terraform repository" /></a>
+</td>
+</tr>
+</table>
+
+### 06 / Always-On — Highly available hosting platform
+
+<table>
+<tr>
+<td width="72%">
+<b>High availability · Infrastructure & application services</b><br/><br/>
+A help desk and shop hosted across two VMs behind a Keepalived virtual IP and HAProxy. The project README documents PostgreSQL 16 streaming replication with automatic failover, Redis Sentinel, and Prometheus/Grafana monitoring.<br/><br/>
+<b>Contribution</b> · Built and integrated the high-availability platform components.<br/>
+<b>Technology</b> · Docker Compose · Flask · HAProxy · Keepalived · PostgreSQL · Redis Sentinel · Prometheus · Grafana · GitHub Actions
+</td>
+<td width="28%" align="center">
+<img src="https://img.shields.io/badge/STATUS-Complete-6A1B4D?style=flat-square" alt="Complete" /><br/><br/>
+<a href="https://github.com/maissahamdi047-sys/Plateforme-hebergement-HA"><img src="https://img.shields.io/badge/Repository-Explore-2A1030?style=for-the-badge&logo=github&logoColor=white" alt="Always-On repository" /></a>
+</td>
+</tr>
+</table>
+
+### 07 / Domain Control — Active Directory security lab
+
+<table>
+<tr>
+<td width="72%">
+<b>Authorized lab assessment · GOAD environment</b><br/><br/>
+Assessment of the deliberately vulnerable GOAD multi-domain lab, documenting ten findings and reaching full compromise of the `north` child domain. The project focuses on attack-path analysis and security observations in an isolated learning environment.<br/><br/>
+<b>Contribution</b> · Performed and documented the lab assessment and findings.<br/>
+<b>Technology</b> · Nmap · NetExec · BloodHound · Impacket · Responder · Kali Linux
+</td>
+<td width="28%" align="center">
+<img src="https://img.shields.io/badge/STATUS-Complete-6A1B4D?style=flat-square" alt="Complete" /><br/><br/>
+<a href="https://github.com/maissahamdi047-sys/GOAD_Lab"><img src="https://img.shields.io/badge/Repository-Explore-2A1030?style=for-the-badge&logo=github&logoColor=white" alt="Domain Control lab repository" /></a>
+</td>
+</tr>
+</table>
+
+> Offensive-security work is limited to authorized, isolated labs and educational environments.
+
 ---
 
-## Stack
+## ⬡ Technology toolkit
 
-**Languages** · `Python` `Java` `PHP` `JavaScript`
+<div align="center">
 
-**DevSecOps** · `Docker` `GitHub Actions` `Git` `Semgrep` `Gitleaks` `Trivy` `OWASP Dependency-Check`
+**Programming**<br/>
+<img src="https://skillicons.dev/icons?i=python,java,php,js&theme=dark" alt="Python, Java, PHP, JavaScript" />
 
-**SOC & Blue Team** · `Wazuh` `Suricata` `pfSense` `TheHive` `Shuffle` `Wireshark`
+**DevSecOps**<br/>
+<img src="https://skillicons.dev/icons?i=docker,githubactions,git,linux&theme=dark" alt="Docker, GitHub Actions, Git, Linux" /><br/>
+<sub>Semgrep · Gitleaks · Trivy · OWASP Dependency-Check</sub>
 
-**Network** · `Cisco IOS` `GNS3` `MPLS` `OSPF` `BGP` `HSRP` `VLAN` `AAA/RADIUS` `SNMPv3`
+**SOC & Blue Team**<br/>
+<img src="https://img.shields.io/badge/Wazuh-6A1B4D?style=flat-square" alt="Wazuh" />
+<img src="https://img.shields.io/badge/Suricata-C2185B?style=flat-square" alt="Suricata" />
+<img src="https://img.shields.io/badge/TheHive-2A1030?style=flat-square" alt="TheHive" />
+<img src="https://img.shields.io/badge/Shuffle-6A1B4D?style=flat-square" alt="Shuffle" />
+<img src="https://img.shields.io/badge/pfSense-2A1030?style=flat-square" alt="pfSense" />
 
-**Cloud & IaC** · `Terraform` `AWS` `Linux`
+**Networking**<br/>
+<img src="https://img.shields.io/badge/Cisco%20IOS-6A1B4D?style=flat-square&logo=cisco&logoColor=white" alt="Cisco IOS" />
+<img src="https://img.shields.io/badge/GNS3-C2185B?style=flat-square" alt="GNS3" />
+<img src="https://img.shields.io/badge/OSPF%20%2F%20BGP-2A1030?style=flat-square" alt="OSPF and BGP" />
+<img src="https://img.shields.io/badge/MPLS%20%2F%20VLAN-D46A9F?style=flat-square" alt="MPLS and VLAN" />
 
-**Offensive (academic labs)** · `Kali Linux` `Nmap` `Burp Suite` `BloodHound` `Impacket` `Hashcat`
+**Cloud & Infrastructure**<br/>
+<img src="https://skillicons.dev/icons?i=aws,terraform,linux&theme=dark" alt="AWS, Terraform, Linux" />
 
-**Monitoring & HA** · `Prometheus` `Grafana` `Zabbix` `HAProxy`
+**Monitoring**<br/>
+<img src="https://img.shields.io/badge/Prometheus-6A1B4D?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
+<img src="https://img.shields.io/badge/Grafana-C2185B?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
+<img src="https://img.shields.io/badge/Zabbix-2A1030?style=flat-square" alt="Zabbix" />
+<img src="https://img.shields.io/badge/CloudWatch-D46A9F?style=flat-square&logo=amazoncloudwatch&logoColor=white" alt="Amazon CloudWatch" />
 
-**Data & Web** · `MySQL` `PostgreSQL` `SQLite` `Redis` `Spring Boot` `Next.js` `FastAPI` `Flask` `Symfony`
+**Databases**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis&theme=dark" alt="MySQL, PostgreSQL, Redis" />
+
+</div>
 
 ---
 
-## Learning & Certifications
+## ◌ Learning & practice
 
-<!-- TODO: add only certifications that have been obtained, with issuer and year. None are listed until confirmed. -->
+- **MITRE ATT&CK** — detection and malware-behavior analysis in project work.
+- **OWASP Top 10 (2021)** — hands-on assessment using OWASP Juice Shop.
+- **Active Directory security** — attack paths and layered remediation in an isolated lab.
+- **Business continuity** — ISO 22301 documentation and project practice.
 
-Frameworks I work with in my projects:
-
-- **MITRE ATT&CK** for detections and malware behaviour
-- **OWASP Top 10 (2021)** through hands-on assessment
-- **ISO 22301** for business continuity documentation
-- **Active Directory security**: attack paths and layered remediation
+<sub>Certifications are intentionally not listed here until confirmed as obtained.</sub>
 
 ---
 
-## Activity
+## ◇ GitHub activity
 
-<img src="https://ghchart.rshah.org/c2185b/maissahamdi047-sys" alt="GitHub contribution graph" width="100%"/>
+<div align="center">
+
+<img src="https://ghchart.rshah.org/C2185B/maissahamdi047-sys" alt="Maissa Hamdi's GitHub contribution graph" width="92%" />
+
+</div>
 
 ---
 
-## Contact
+## ✉ Let's connect
 
-I am looking for a **PFE internship (2026–2027)** in DevSecOps, SOC / Blue Team, Network Security or Cloud Security.
+<div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/maissa-hamdi-04a75a390) · [maissahamdi047@gmail.com](mailto:maissahamdi047@gmail.com)
+**PFE internship · 2026–2027**  &nbsp;|&nbsp; DevSecOps · SOC / Blue Team · Network Security · Cloud Security
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:c2185b,60:6a1b4d,100:1a0b2e&height=80&section=footer" width="100%" alt=""/>
+<a href="mailto:maissahamdi047@gmail.com"><img src="https://img.shields.io/badge/Email-maissahamdi047%40gmail.com-C2185B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Maissa" /></a>
+<a href="https://www.linkedin.com/in/maissa-hamdi-04a75a390"><img src="https://img.shields.io/badge/LinkedIn-Maissa%20Hamdi-6A1B4D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:D46A9F,45:6A1B4D,100:1A0B2E&height=90&section=footer" width="100%" alt="Purple and rose gradient footer" />
+
+</div>
