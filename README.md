@@ -12,7 +12,7 @@
 
 <br/><br/>
 
-[Profile](#-profile) &nbsp;·&nbsp; [Projects](#-featured-projects) &nbsp;·&nbsp; [Toolkit](#-technology-toolkit) &nbsp;·&nbsp; [Roadmap](#-in-preparation) &nbsp;·&nbsp; [Contact](#-lets-connect)
+[Profile](#-profile) &nbsp;·&nbsp; [Projects](#-featured-projects) &nbsp;·&nbsp; [Toolkit](#-technology-toolkit) &nbsp;·&nbsp; [Contact](#-lets-connect)
 
 </div>
 
@@ -150,79 +150,25 @@ Authorized assessment of the deliberately vulnerable **GOAD** multi-domain lab: 
 
 > Offensive-security work is limited to authorized, isolated labs and educational environments.
 
-<details>
-<summary><b>🔄 See the pipelines and workflows</b></summary>
-
-<br/>
-
-**King Shopping: CI/CD security pipeline**
-
-```mermaid
-flowchart LR
-    A[Push] --> B[Backend tests] --> C[Semgrep SAST] --> D[Gitleaks]
-    D --> E[OWASP Dependency-Check] --> F[Docker build] --> G[Trivy scan]
-    G --> H[GitHub Actions runner]
-```
-
-**Open SOC: from signal to case**
-
-```mermaid
-flowchart LR
-    A[Lab traffic] --> B[pfSense + Suricata]
-    B --> C[Wazuh alerts]
-    C --> D[Shuffle workflow]
-    D --> E[TheHive case]
-```
-
-**PyHunter: analysis flow**
-
-```mermaid
-flowchart LR
-    A[PCAP · auth logs · EVTX/XML] --> B[Parse & normalize]
-    B --> C[YAML rules + detectors]
-    C --> D[Optional enrichment]
-    D --> E[HTML · JSON · SOAR artifacts]
-```
-
-</details>
-
 ---
 
 ## ⬡ Technology toolkit
 
 <div align="center">
 
-**Programming**<br/>
-<img src="https://skillicons.dev/icons?i=python,java,php,js&theme=dark" alt="Python, Java, PHP, JavaScript" />
+| | |
+|:---|:---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-6A1B4D?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-6A1B4D?style=flat-square&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-6A1B4D?style=flat-square&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-6A1B4D?style=flat-square&logo=javascript&logoColor=white) |
+| **Frameworks** | ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-C2185B?style=flat-square&logo=springboot&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-C2185B?style=flat-square&logo=nextdotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-C2185B?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-C2185B?style=flat-square&logo=flask&logoColor=white) |
+| **DevSecOps** | ![Docker](https://img.shields.io/badge/Docker-D46A9F?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-D46A9F?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-D46A9F?style=flat-square&logo=git&logoColor=white) ![Semgrep](https://img.shields.io/badge/Semgrep-D46A9F?style=flat-square&logo=semgrep&logoColor=white) ![Gitleaks](https://img.shields.io/badge/Gitleaks-D46A9F?style=flat-square) ![Trivy](https://img.shields.io/badge/Trivy-D46A9F?style=flat-square) ![OWASP Dependency-Check](https://img.shields.io/badge/OWASP%20Dependency--Check-D46A9F?style=flat-square) |
+| **SOC & Blue Team** | ![Wazuh](https://img.shields.io/badge/Wazuh-2A1030?style=flat-square) ![Suricata](https://img.shields.io/badge/Suricata-2A1030?style=flat-square) ![TheHive](https://img.shields.io/badge/TheHive-2A1030?style=flat-square) ![Shuffle](https://img.shields.io/badge/Shuffle-2A1030?style=flat-square) ![pfSense](https://img.shields.io/badge/pfSense-2A1030?style=flat-square) |
+| **Networking** | ![Cisco IOS](https://img.shields.io/badge/Cisco%20IOS-6A1B4D?style=flat-square&logo=cisco&logoColor=white) ![GNS3](https://img.shields.io/badge/GNS3-6A1B4D?style=flat-square) ![MPLS](https://img.shields.io/badge/MPLS-6A1B4D?style=flat-square) ![OSPF / BGP](https://img.shields.io/badge/OSPF%20%2F%20BGP-6A1B4D?style=flat-square) ![VLAN](https://img.shields.io/badge/VLAN-6A1B4D?style=flat-square) |
+| **Cloud & Infrastructure** | ![AWS](https://img.shields.io/badge/AWS-C2185B?style=flat-square&logo=amazonwebservices&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-C2185B?style=flat-square&logo=terraform&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-C2185B?style=flat-square&logo=linux&logoColor=white) ![VMware](https://img.shields.io/badge/VMware-C2185B?style=flat-square&logo=vmware&logoColor=white) ![HAProxy](https://img.shields.io/badge/HAProxy-C2185B?style=flat-square) ![Keepalived](https://img.shields.io/badge/Keepalived-C2185B?style=flat-square) |
+| **Monitoring** | ![Prometheus](https://img.shields.io/badge/Prometheus-D46A9F?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-D46A9F?style=flat-square&logo=grafana&logoColor=white) ![Zabbix](https://img.shields.io/badge/Zabbix-D46A9F?style=flat-square) ![CloudWatch](https://img.shields.io/badge/CloudWatch-D46A9F?style=flat-square) |
+| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-2A1030?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2A1030?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-2A1030?style=flat-square&logo=redis&logoColor=white) |
+| **Offensive lab tools** | ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-6A1B4D?style=flat-square&logo=kalilinux&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-6A1B4D?style=flat-square) ![BloodHound](https://img.shields.io/badge/BloodHound-6A1B4D?style=flat-square) ![Impacket](https://img.shields.io/badge/Impacket-6A1B4D?style=flat-square) ![NetExec](https://img.shields.io/badge/NetExec-6A1B4D?style=flat-square) ![Responder](https://img.shields.io/badge/Responder-6A1B4D?style=flat-square) |
 
-**DevSecOps**<br/>
-<img src="https://skillicons.dev/icons?i=docker,githubactions,git,linux&theme=dark" alt="Docker, GitHub Actions, Git, Linux" /><br/>
-<sub>Semgrep · Gitleaks · Trivy · OWASP Dependency-Check</sub>
-
-**Cloud & Infrastructure**<br/>
-<img src="https://skillicons.dev/icons?i=aws,terraform,linux&theme=dark" alt="AWS, Terraform, Linux" />
-
-**Databases**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis&theme=dark" alt="MySQL, PostgreSQL, Redis" />
-
-**SOC & Blue Team**<br/>
-<img src="https://img.shields.io/badge/Wazuh-6A1B4D?style=for-the-badge" alt="Wazuh" />
-<img src="https://img.shields.io/badge/Suricata-C2185B?style=for-the-badge" alt="Suricata" />
-<img src="https://img.shields.io/badge/TheHive-2A1030?style=for-the-badge" alt="TheHive" />
-<img src="https://img.shields.io/badge/Shuffle-6A1B4D?style=for-the-badge" alt="Shuffle" />
-<img src="https://img.shields.io/badge/pfSense-2A1030?style=for-the-badge" alt="pfSense" />
-
-**Networking**<br/>
-<img src="https://img.shields.io/badge/Cisco%20IOS-6A1B4D?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco IOS" />
-<img src="https://img.shields.io/badge/GNS3-C2185B?style=for-the-badge" alt="GNS3" />
-<img src="https://img.shields.io/badge/OSPF%20%2F%20BGP-2A1030?style=for-the-badge" alt="OSPF and BGP" />
-<img src="https://img.shields.io/badge/MPLS%20%2F%20VLAN-D46A9F?style=for-the-badge" alt="MPLS and VLAN" />
-
-**Monitoring**<br/>
-<img src="https://img.shields.io/badge/Prometheus-6A1B4D?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
-<img src="https://img.shields.io/badge/Grafana-C2185B?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
-<img src="https://img.shields.io/badge/Zabbix-2A1030?style=for-the-badge" alt="Zabbix" />
-<img src="https://img.shields.io/badge/CloudWatch-D46A9F?style=for-the-badge&logo=amazoncloudwatch&logoColor=white" alt="Amazon CloudWatch" />
+<sub>Offensive tools are used only in authorized, isolated lab environments.</sub>
 
 </div>
 
@@ -236,20 +182,6 @@ flowchart LR
 | **OWASP Top 10 (2021)** | Hands-on assessment with OWASP Juice Shop |
 | **Active Directory security** | Attack paths and layered remediation in an isolated lab |
 | **Business continuity** | ISO 22301 documentation and project practice |
-
----
-
-## ◆ In preparation
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/AWS%20SAA--C03-In%20preparation-D46A9F?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS SAA-C03, in preparation" />
-<img src="https://img.shields.io/badge/RHCSA%20EX200-In%20preparation-C2185B?style=for-the-badge&logo=redhat&logoColor=white" alt="RHCSA EX200, in preparation" />
-<img src="https://img.shields.io/badge/OSCP-Roadmap-6A1B4D?style=for-the-badge" alt="OSCP, roadmap" />
-
-<sub>Listed as goals, not as obtained certifications.</sub>
-
-</div>
 
 ---
 
