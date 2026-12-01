@@ -156,107 +156,32 @@ Authorized assessment of the deliberately vulnerable **GOAD** multi-domain lab: 
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" valign="top" width="50%">
-<b>Programming</b>
-<table align="center"><tr>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" height="48" alt="Python" title="Python" /><br/><sub>Python</sub></td>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" height="48" alt="Java" title="Java" /><br/><sub>Java</sub></td>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=php&theme=dark" width="48" height="48" alt="PHP" title="PHP" /><br/><sub>PHP</sub></td>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" title="JavaScript" /><br/><sub>JavaScript</sub></td>
-</tr></table>
-</td>
-<td align="center" valign="top" width="50%">
-<b>Frameworks</b>
-<table align="center"><tr>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=spring&theme=dark" width="48" height="48" alt="Spring Boot" title="Spring Boot" /><br/><sub>Spring Boot</sub></td>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js" title="Next.js" /><br/><sub>Next.js</sub></td>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="48" height="48" alt="FastAPI" title="FastAPI" /><br/><sub>FastAPI</sub></td>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="48" height="48" alt="Flask" title="Flask" /><br/><sub>Flask</sub></td>
-</tr></table>
-</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%">
-<b>DevSecOps</b>
-<table align="center"><tr>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48" alt="Docker" title="Docker" /><br/><sub>Docker</sub></td>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" /><br/><sub>GitHub Actions</sub></td>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git" title="Git" /><br/><sub>Git</sub></td>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" height="48" alt="Linux" title="Linux" /><br/><sub>Linux</sub></td>
-</tr></table>
-</td>
-<td align="center" valign="top" width="50%">
-<b>Application security</b>
-<table align="center"><tr>
-<td align="center" valign="top" width="92"><img src="./assets/icons/semgrep.png" width="48" height="48" alt="Semgrep" title="Semgrep" /><br/><sub>Semgrep</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/gitleaks.png" width="48" height="48" alt="Gitleaks" title="Gitleaks" /><br/><sub>Gitleaks</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/trivy.png" width="48" height="48" alt="Trivy" title="Trivy" /><br/><sub>Trivy</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/owasp.png" width="48" height="48" alt="Dependency-Check" title="Dependency-Check" /><br/><sub>Dependency-Check</sub></td>
-</tr></table>
-</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%">
-<b>SOC & Blue Team</b>
-<table align="center"><tr>
-<td align="center" valign="top" width="92"><img src="./assets/icons/wazuh.png" width="48" height="48" alt="Wazuh" title="Wazuh" /><br/><sub>Wazuh</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/suricata.png" width="48" height="48" alt="Suricata" title="Suricata" /><br/><sub>Suricata</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/thehive.png" width="48" height="48" alt="TheHive" title="TheHive" /><br/><sub>TheHive</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/shuffle.png" width="48" height="48" alt="Shuffle" title="Shuffle" /><br/><sub>Shuffle</sub></td>
-</tr></table>
-</td>
-<td align="center" valign="top" width="50%">
-<b>Networking</b>
-<table align="center"><tr>
-<td align="center" valign="top" width="92"><img src="./assets/icons/cisco.png" width="48" height="48" alt="Cisco IOS" title="Cisco IOS" /><br/><sub>Cisco IOS</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/gns3.png" width="48" height="48" alt="GNS3" title="GNS3" /><br/><sub>GNS3</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/pfsense.png" width="48" height="48" alt="pfSense" title="pfSense" /><br/><sub>pfSense</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/haproxy.png" width="48" height="48" alt="HAProxy" title="HAProxy" /><br/><sub>HAProxy</sub></td>
-</tr></table>
-</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%">
-<b>Cloud & Infrastructure</b>
-<table align="center"><tr>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" height="48" alt="AWS" title="AWS" /><br/><sub>AWS</sub></td>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=terraform&theme=dark" width="48" height="48" alt="Terraform" title="Terraform" /><br/><sub>Terraform</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/vmware.png" width="48" height="48" alt="VMware" title="VMware" /><br/><sub>VMware</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/keepalived.png" width="48" height="48" alt="Keepalived" title="Keepalived" /><br/><sub>Keepalived</sub></td>
-</tr></table>
-</td>
-<td align="center" valign="top" width="50%">
-<b>Monitoring</b>
-<table align="center"><tr>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=prometheus&theme=dark" width="48" height="48" alt="Prometheus" title="Prometheus" /><br/><sub>Prometheus</sub></td>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="48" height="48" alt="Grafana" title="Grafana" /><br/><sub>Grafana</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/zabbix.png" width="48" height="48" alt="Zabbix" title="Zabbix" /><br/><sub>Zabbix</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/cloudwatch.png" width="48" height="48" alt="CloudWatch" title="CloudWatch" /><br/><sub>CloudWatch</sub></td>
-</tr></table>
-</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%">
-<b>Databases</b>
-<table align="center"><tr>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" height="48" alt="MySQL" title="MySQL" /><br/><sub>MySQL</sub></td>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=postgresql&theme=dark" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" /><br/><sub>PostgreSQL</sub></td>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="48" height="48" alt="Redis" title="Redis" /><br/><sub>Redis</sub></td>
-</tr></table>
-</td>
-<td align="center" valign="top" width="50%">
-<b>Offensive lab tools</b>
-<table align="center"><tr>
-<td align="center" valign="top" width="92"><img src="https://skillicons.dev/icons?i=kali&theme=dark" width="48" height="48" alt="Kali Linux" title="Kali Linux" /><br/><sub>Kali Linux</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/nmap.png" width="48" height="48" alt="Nmap" title="Nmap" /><br/><sub>Nmap</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/bloodhound.png" width="48" height="48" alt="BloodHound" title="BloodHound" /><br/><sub>BloodHound</sub></td>
-<td align="center" valign="top" width="92"><img src="./assets/icons/netexec.png" width="48" height="48" alt="NetExec" title="NetExec" /><br/><sub>NetExec</sub></td>
-</tr></table>
-</td>
-</tr>
-</table>
+**Programming**<br/>
+<img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" height="48" alt="Python" title="Python" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" height="48" alt="Java" title="Java" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=php&theme=dark" width="48" height="48" alt="PHP" title="PHP" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" title="JavaScript" />
+
+**Frameworks**<br/>
+<img src="https://skillicons.dev/icons?i=spring&theme=dark" width="48" height="48" alt="Spring Boot" title="Spring Boot" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js" title="Next.js" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="48" height="48" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=flask&theme=dark" width="48" height="48" alt="Flask" title="Flask" />
+
+**DevSecOps**<br/>
+<img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48" alt="Docker" title="Docker" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git" title="Git" />&nbsp;&nbsp;<img src="./assets/icons/semgrep.png" width="48" height="48" alt="Semgrep" title="Semgrep" />&nbsp;&nbsp;<img src="./assets/icons/trivy.png" width="48" height="48" alt="Trivy" title="Trivy" />&nbsp;&nbsp;<img src="./assets/icons/owasp.png" width="48" height="48" alt="OWASP Dependency-Check" title="OWASP Dependency-Check" />
+
+**SOC & Blue Team**<br/>
+<img src="./assets/icons/wazuh.png" width="48" height="48" alt="Wazuh" title="Wazuh" />&nbsp;&nbsp;<img src="./assets/icons/thehive.png" width="48" height="48" alt="TheHive" title="TheHive" />&nbsp;&nbsp;<img src="./assets/icons/shuffle.png" width="48" height="48" alt="Shuffle" title="Shuffle" />&nbsp;&nbsp;<img src="./assets/icons/pfsense.png" width="48" height="48" alt="pfSense" title="pfSense" />
+
+**Networking**<br/>
+<img src="./assets/icons/cisco.png" width="48" height="48" alt="Cisco" title="Cisco" />&nbsp;&nbsp;<img src="./assets/icons/gns3.png" width="48" height="48" alt="GNS3" title="GNS3" />&nbsp;&nbsp;<img src="./assets/icons/haproxy.png" width="48" height="48" alt="HAProxy" title="HAProxy" />&nbsp;&nbsp;<img src="./assets/icons/keepalived.png" width="48" height="48" alt="Keepalived" title="Keepalived" />
+
+**Cloud & Infrastructure**<br/>
+<img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" height="48" alt="AWS" title="AWS" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=terraform&theme=dark" width="48" height="48" alt="Terraform" title="Terraform" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" height="48" alt="Linux" title="Linux" />&nbsp;&nbsp;<img src="./assets/icons/vmware.png" width="48" height="48" alt="VMware" title="VMware" />
+
+**Monitoring**<br/>
+<img src="https://skillicons.dev/icons?i=prometheus&theme=dark" width="48" height="48" alt="Prometheus" title="Prometheus" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="48" height="48" alt="Grafana" title="Grafana" />&nbsp;&nbsp;<img src="./assets/icons/zabbix.png" width="48" height="48" alt="Zabbix" title="Zabbix" />&nbsp;&nbsp;<img src="./assets/icons/cloudwatch.png" width="48" height="48" alt="Amazon CloudWatch" title="Amazon CloudWatch" />
+
+**Databases**<br/>
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" height="48" alt="MySQL" title="MySQL" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postgresql&theme=dark" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=redis&theme=dark" width="48" height="48" alt="Redis" title="Redis" />
+
+**Offensive lab tools**<br/>
+<img src="https://skillicons.dev/icons?i=kali&theme=dark" width="48" height="48" alt="Kali Linux" title="Kali Linux" />&nbsp;&nbsp;<img src="./assets/icons/nmap.png" width="48" height="48" alt="Nmap" title="Nmap" />&nbsp;&nbsp;<img src="./assets/icons/bloodhound.png" width="48" height="48" alt="BloodHound" title="BloodHound" />&nbsp;&nbsp;<img src="./assets/icons/netexec.png" width="48" height="48" alt="NetExec" title="NetExec" />
 
 <sub>Offensive tools are used only in authorized, isolated lab environments.</sub>
 
