@@ -1,13 +1,21 @@
 <div align="center">
 
-# Maissa Hamdi
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,50:6a1b4d,100:c2185b&height=230&section=header&text=Maissa%20Hamdi&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20Engineering%20Student&descSize=20&descAlignY=60" width="100%" alt="Maissa Hamdi, Cybersecurity Engineering Student"/>
 
-**Cybersecurity Engineering Student · DevSecOps · SOC / Blue Team · Network Security**
+### DevSecOps · SOC / Blue Team · Network & Cloud Security
 
-TEK-UP University, Tunis · Seeking a **PFE internship (2026–2027)**
+TEK-UP University, Tunis · **Open to a PFE internship (2026–2027)**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maissa_Hamdi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maissa-hamdi-04a75a390)
-[![Email](https://img.shields.io/badge/Email-maissahamdi047%40gmail.com-C2185B?style=flat-square&logo=gmail&logoColor=white)](mailto:maissahamdi047@gmail.com)
+![DevSecOps](https://img.shields.io/badge/DevSecOps-6a1b4d?style=flat-square)
+![SOC / Blue Team](https://img.shields.io/badge/SOC_%2F_Blue_Team-6a1b4d?style=flat-square)
+![Network Security](https://img.shields.io/badge/Network_Security-6a1b4d?style=flat-square)
+![Cloud Security](https://img.shields.io/badge/Cloud_Security-6a1b4d?style=flat-square)
+![PFE 2026-2027](https://img.shields.io/badge/PFE_2026--2027-open_to_offers-c2185b?style=flat-square)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maissa_Hamdi-d46a9f?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maissa-hamdi-04a75a390)
+[![Email](https://img.shields.io/badge/Email-maissahamdi047%40gmail.com-c2185b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maissahamdi047@gmail.com)
+
+[About](#about) · [Expertise](#expertise) · [Experience](#education--experience) · [Projects](#featured-projects) · [Labs](#research--security-labs) · [Skills](#technical-skills) · [Contact](#contact)
 
 </div>
 
@@ -15,38 +23,39 @@ TEK-UP University, Tunis · Seeking a **PFE internship (2026–2027)**
 
 ## About
 
-I am a cybersecurity engineering student specialising in computer systems and network security. My work covers three areas that a modern security team relies on: building security into the software delivery pipeline, detecting and responding to threats, and designing resilient networks.
+I am a cybersecurity engineering student specialising in computer systems and network security. I work across the three pillars of a modern security team: **building security into software delivery**, **detecting and responding to threats**, and **designing resilient networks**.
 
-Currently, I design banking network architecture at **BIAT Innovation & Technology** and build a **DevSecOps pipeline** for an e-commerce platform.
+Today I design banking network architecture at BIAT Innovation & Technology, and I am building a DevSecOps pipeline for an e-commerce platform. My projects are documented end to end, with architecture, tooling and demos.
+
+> *Security is a habit built into every commit, every packet path and every alert.*
+
+---
+
+## Expertise
+
+| | DevSecOps | SOC / Blue Team | Network Security |
+|:--|:--|:--|:--|
+| **Focus** | Shift security left in CI/CD | Detect, analyse and respond | Segment, harden and keep available |
+| **Practice** | SAST, secret scanning, SCA and container scanning on every push | Segmented lab with detection, alerting, case management and automation | VLANs, ACLs, OSPF/BGP, HSRP, MPLS, AAA/RADIUS, SNMPv3 |
+| **Tools** | `Semgrep` `Gitleaks` `Dependency-Check` `Trivy` | `pfSense` `Suricata` `Wazuh` `TheHive` `Shuffle` | `Cisco IOS` `GNS3` `Zabbix` |
+
+Complementary areas: **cloud infrastructure as code** (Terraform, AWS), **high availability**, **Active Directory attack paths** and **malware analysis**, all practised in isolated labs.
+
+---
+
+## Education & Experience
 
 | | |
 |:--|:--|
-| **Education** | Cybersecurity Engineering (Computer Systems & Network Security), TEK-UP University |
-| **Current role** | Network Architecture Design Intern, BIAT Innovation & Technology (since Jul 2025) |
-| **Looking for** | PFE internship 2026–2027: DevSecOps, SOC / Blue Team, or Network & Cloud Security |
+| **Education** | Cybersecurity Engineering (Computer Systems & Network Security), TEK-UP University, Tunis |
 | **Languages** | Arabic (native) · French (B2) · English (B2) |
 
----
+**Network Architecture Design Intern, Banking Infrastructure**
+BIAT Innovation & Technology · La Goulette, Tunisia (hybrid) · *Jul 2025 – present*
 
-## Areas of Focus
+Design and securing of a bank network infrastructure using the Collapsed Core approach:
 
-| Area | What I do | Tools |
-|:--|:--|:--|
-| **DevSecOps** | Run security checks (SAST, secrets, SCA, container scanning) automatically on every commit | Semgrep, Gitleaks, OWASP Dependency-Check, Trivy, GitHub Actions |
-| **SOC / Blue Team** | Monitor segmented networks, detect attacks, turn alerts into cases and automated actions | pfSense, Suricata, Wazuh, TheHive, Shuffle |
-| **Network Security** | Design segmented, redundant and supervised networks | Cisco IOS, GNS3, MPLS, OSPF, BGP, Zabbix |
-| **Cloud** | Provision cloud infrastructure as code | AWS, Terraform |
-
----
-
-## Experience
-
-**Network Architecture Design Intern** · BIAT Innovation & Technology
-La Goulette, Tunisia (hybrid) · Jul 2025 – present
-
-Design of a banking network infrastructure based on the Collapsed Core model:
-
-- **Segmentation:** VLAN-based separation of services
+- **Segmentation:** critical services isolated with VLANs
 - **Hardening:** ACLs and traffic-filtering policies
 - **Routing:** OSPF and BGP for inter-site connectivity
 - **Availability:** HSRP, EtherChannel and Spanning Tree
@@ -54,67 +63,167 @@ Design of a banking network infrastructure based on the Collapsed Core model:
 
 ---
 
+## Working Method
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Inter, Segoe UI, sans-serif','fontSize':'14px','primaryColor':'#2a1030','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f'}}}%%
+flowchart LR
+    A("Code"):::base --> B("Build"):::base --> C("Scan"):::core --> D("Container"):::core --> E("Deploy"):::base --> F("Monitor"):::key --> G("Respond"):::key
+    G -.-> A
+    classDef base fill:#2a1030,stroke:#d46a9f,color:#ffffff;
+    classDef core fill:#6a1b4d,stroke:#d46a9f,color:#ffffff;
+    classDef key fill:#1a0b2e,stroke:#c2185b,stroke-width:2px,color:#ffffff;
+```
+
+| Shift left | Detect early | Respond fast |
+|:--|:--|:--|
+| Security checks run in the pipeline, on every commit | Segmented networks with monitored zones | Alerts become cases and automated actions |
+
+---
+
 ## Featured Projects
 
-### Security Engineering
+### Open SOC · Security Operations / Blue Team
 
-#### King Shopping: Secured E-commerce Platform · *In progress*
-Full-stack e-commerce platform with security built into the delivery pipeline. A GitHub Actions workflow (self-hosted runner) runs on every push:
+**Status:** validated
 
-`Backend tests → SAST (Semgrep) → Secret scanning (Gitleaks) → SCA (Dependency-Check) → Multi-stage Docker build → Container scan (Trivy)`
+| | |
+|:--|:--|
+| **Need** | Go from a network alert to a handled incident |
+| **Solution** | A full open-source SOC in a segmented WAN/LAN/DMZ environment covering **Monitor → Detect → Analyze → Respond** |
+| **Result** | Validated with real attack simulations (Nmap reconnaissance, SSH brute force with Hydra), traced from detection to alert to case |
+| **Contribution** | Deployed the full stack and validated it end to end |
+| **Stack** | `pfSense` `Suricata` `Wazuh` `TheHive` `Shuffle` `Kali Linux` `VMware` |
 
-Docker images are built in multiple stages to reduce the production attack surface.
-**Stack:** Spring Boot, Next.js, FastAPI, MySQL, Docker, GitHub Actions
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Inter, Segoe UI, sans-serif','fontSize':'14px','primaryColor':'#2a1030','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f'}}}%%
+flowchart LR
+    A("Kali<br/>Nmap · Hydra"):::base --> B("pfSense + Suricata<br/>WAN · LAN · DMZ"):::core --> C("Wazuh<br/>detection · alerts"):::core --> D("Shuffle<br/>automation"):::key --> E("TheHive<br/>cases"):::key
+    classDef base fill:#2a1030,stroke:#d46a9f,color:#ffffff;
+    classDef core fill:#6a1b4d,stroke:#d46a9f,color:#ffffff;
+    classDef key fill:#1a0b2e,stroke:#c2185b,stroke-width:2px,color:#ffffff;
+```
 
-#### PyHunter: Log & Traffic Detection Tool · *Complete*
-Python CLI that analyses PCAP/PCAPNG files, authentication logs and EVTX/XML, applies YAML detection rules (port scan, brute force, DNS), maps findings to MITRE ATT&CK and exports JSON/HTML reports. Optional VirusTotal enrichment.
-**Stack:** Python, Scapy, YAML, pytest · [Repository](https://github.com/maissahamdi047-sys/PyHunter)
+[Repository](https://github.com/maissahamdi047-sys/SOC) · [Demo video](https://github.com/maissahamdi047-sys/SOC/releases/download/v1.1.1/soc.mp4)
 
-### Blue Team
+---
 
-#### Open-Source SOC Lab · *Validated*
-Full SOC in a segmented WAN/LAN/DMZ environment covering **Monitor → Detect → Analyze → Respond**. Validated with real attacks (Nmap reconnaissance, SSH brute force with Hydra), traced from detection to alert to case management.
+### King Shopping · DevSecOps CI/CD
 
-`Kali → pfSense + Suricata → Wazuh → Shuffle → TheHive`
+**Status:** in progress
 
-**Stack:** pfSense, Suricata, Wazuh, TheHive, Shuffle, Kali Linux, VMware · [Repository](https://github.com/maissahamdi047-sys/SOC) · [Demo video](https://github.com/maissahamdi047-sys/SOC/releases/download/v1.1.1/soc.mp4)
+| | |
+|:--|:--|
+| **Need** | Security checks that come too late are expensive |
+| **Solution** | A full-stack e-commerce platform with security integrated into every stage of delivery. A GitHub Actions pipeline (self-hosted runner) runs on every push |
+| **Controls** | SAST (Semgrep), secret scanning (Gitleaks), SCA (OWASP Dependency-Check), container scanning (Trivy), backend test suite, hardened multi-stage Docker builds to shrink the production image's attack surface |
+| **Contribution** | Designed and hardened the CI/CD pipeline |
+| **Stack** | `Spring Boot` `Next.js` `FastAPI` `MySQL` `Docker` `GitHub Actions` |
 
-### Networks & Infrastructure
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Inter, Segoe UI, sans-serif','fontSize':'14px','primaryColor':'#2a1030','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f'}}}%%
+flowchart LR
+    P("Push"):::base --> T("Backend<br/>tests"):::base --> S1("SAST<br/>Semgrep"):::core --> S2("Secrets<br/>Gitleaks"):::core --> S3("SCA<br/>Dependency-Check"):::core --> K("Multi-stage<br/>Docker build"):::base --> S4("Container scan<br/>Trivy"):::core --> H("Hardened image"):::key
+    classDef base fill:#2a1030,stroke:#d46a9f,color:#ffffff;
+    classDef core fill:#6a1b4d,stroke:#d46a9f,color:#ffffff;
+    classDef key fill:#1a0b2e,stroke:#c2185b,stroke-width:2px,color:#ffffff;
+```
 
-#### Enterprise Network Backbone · *Complete*
-Secure interconnection of a headquarters and a branch with no single point of failure, designed in GNS3: IP/MPLS backbone with VRF and MP-BGP, fully redundant LAN (HSRP, EtherChannel, OSPF), and centralised supervision with AAA/RADIUS and SNMPv3.
-**Stack:** GNS3, Cisco IOS, MPLS, OSPF, Zabbix, VMware · [Repository](https://github.com/maissahamdi047-sys/Network-Architecture-and-Security)
+---
 
-#### Always-On: High-Availability Platform · *Complete*
-Two-VM platform that keeps two applications available when a node fails: HAProxy and Keepalived load balancing, PostgreSQL replication, Redis Sentinel, and Prometheus/Grafana monitoring.
-**Stack:** Docker Compose, Flask, HAProxy, PostgreSQL, Redis, Grafana · [Repository](https://github.com/maissahamdi047-sys/Plateforme-hebergement-HA)
+### PyHunter · Python Security Analysis
 
-#### MediCare Tunis: Cloud Infrastructure as Code
-AWS infrastructure for a small healthcare business, provisioned with Terraform for the Cloud Security course.
-**Stack:** Terraform, AWS
+**Status:** complete
 
-### Security Research Labs
-*All work below was done in authorised, isolated environments.*
+| | |
+|:--|:--|
+| **Need** | Triaging network and host artifacts by hand is slow |
+| **Solution** | A Python CLI that reads PCAP/PCAPNG, authentication logs and EVTX/XML, applies YAML detection rules, maps findings to MITRE ATT&CK and exports JSON/HTML reports. Optional VirusTotal enrichment |
+| **Detections** | Port scan, brute force, DNS rules |
+| **Stack** | `Python` `Scapy` `YAML` `pytest` |
 
-| Project | Description | Links |
-|:--|:--|:--|
-| **GOAD Lab** (Active Directory) | Enumeration, lateral movement and privilege escalation (Kerberoasting, ACL abuse, pass-the-hash) on a deliberately vulnerable multi-domain environment, followed by remediation. *BloodHound, Impacket, Kali* | [Repo](https://github.com/maissahamdi047-sys/GOAD_Lab) |
-| **AsyncRAT Analysis** | Static, dynamic and automated analysis of a live sample: sandbox detonation, packed-binary analysis, confirmation of process hollowing and Startup-folder persistence. Full MITRE ATT&CK mapping and detection recommendations. *Detect-It-Easy, FLOSS, Process Hacker, Procmon* | [Repo](https://github.com/maissahamdi047-sys/AsyncRAT) · [Demo](https://github.com/maissahamdi047-sys/AsyncRAT/releases/download/v1.1.2/analyse.dynamique.mp4) |
-| **OWASP Top 10 (2021): Juice Shop** | Assessment of each vulnerability class: attack vector, proof of exploitation, business impact and remediation. *Burp Suite, Hashcat, Kali* | [Repo](https://github.com/maissahamdi047-sys/Juice_shop) · [Demo](https://github.com/maissahamdi047-sys/Juice_shop/releases/download/v1.5/Enregistrement.de.l.ecran.2026-03-10.060319.mp4) |
-| **Ransomware Simulation** | Simulated attack chain (encryption, C2 server, decryption) built to study attacker mechanics for detection and response. *Strictly academic, isolated environment.* *Python, Flask* | [Demo](https://github.com/maissahamdi047-sys/Ransomware/releases/download/v1.0/Scenario.mp4) |
-| **Recon** (Biometric access control) | LBPH facial recognition, low-light detection, AES-256 encryption of stored images and database, LSB watermarking of access logs for tamper evidence, GDPR-aware design. *Python, OpenCV* | [Repo](https://github.com/maissahamdi047-sys/Biometrics) |
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Inter, Segoe UI, sans-serif','fontSize':'14px','primaryColor':'#2a1030','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f'}}}%%
+flowchart LR
+    A("PCAP · auth logs<br/>EVTX / XML"):::base --> B("YAML rules<br/>scan · brute force · DNS"):::core --> C("MITRE ATT&CK<br/>mapping"):::core --> D("JSON / HTML<br/>report"):::key
+    V("VirusTotal<br/>optional"):::base -.-> C
+    classDef base fill:#2a1030,stroke:#d46a9f,color:#ffffff;
+    classDef core fill:#6a1b4d,stroke:#d46a9f,color:#ffffff;
+    classDef key fill:#1a0b2e,stroke:#c2185b,stroke-width:2px,color:#ffffff;
+```
+
+[Repository](https://github.com/maissahamdi047-sys/PyHunter)
+
+---
+
+### Backbone · Network Architecture & Security
+
+**Status:** complete
+
+| | |
+|:--|:--|
+| **Need** | Connect a headquarters and a branch securely, with no single point of failure |
+| **Solution** | End-to-end design in GNS3: an IP/MPLS backbone with VRF and MP-BGP for multi-site interconnection, a fully redundant LAN (HSRP, EtherChannel, OSPF) and centralised supervision with AAA/RADIUS and SNMPv3 |
+| **Stack** | `GNS3` `Cisco IOS` `MPLS` `OSPF` `Zabbix` `VMware` |
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Inter, Segoe UI, sans-serif','fontSize':'14px','primaryColor':'#2a1030','primaryTextColor':'#ffffff','primaryBorderColor':'#d46a9f','lineColor':'#d46a9f'}}}%%
+flowchart LR
+    H("Headquarters<br/>HSRP · EtherChannel · OSPF"):::base --> C("IP/MPLS backbone<br/>VRF + MP-BGP"):::core --> B("Branch site"):::base
+    Z("Zabbix · SNMPv3<br/>AAA / RADIUS"):::key -.-> C
+    classDef base fill:#2a1030,stroke:#d46a9f,color:#ffffff;
+    classDef core fill:#6a1b4d,stroke:#d46a9f,color:#ffffff;
+    classDef key fill:#1a0b2e,stroke:#c2185b,stroke-width:2px,color:#ffffff;
+```
+
+[Repository](https://github.com/maissahamdi047-sys/Network-Architecture-and-Security)
+
+---
+
+## Additional Projects
+
+#### Always-On · High availability
+**Need:** keep two applications available when a node fails.
+**Solution:** two-VM platform with HAProxy/Keepalived load balancing, PostgreSQL replication, Redis Sentinel and Prometheus/Grafana monitoring.
+**Stack:** `Docker Compose` `Flask` `HAProxy` `PostgreSQL` `Redis` `Grafana` · [Repository](https://github.com/maissahamdi047-sys/Plateforme-hebergement-HA)
+
+#### Domain Control · Active Directory pentesting lab
+**Need:** understand how Active Directory attack paths work and how to close them.
+**Solution:** hands-on lab on GOAD (Game Of Active Directory), a deliberately vulnerable multi-domain environment: enumeration, lateral movement and privilege escalation (Kerberoasting, ACL abuse, pass-the-hash), then remediation.
+**Stack:** `BloodHound` `Impacket` `Kali Linux` · [Repository](https://github.com/maissahamdi047-sys/GOAD_Lab)
+
+#### MediCare Tunis · Cloud security
+**Solution:** infrastructure as code on AWS with Terraform for a small healthcare business, built for the Cloud Security course.
+**Stack:** `Terraform` `AWS`
+
+---
+
+## Research & Security Labs
+
+*Authorised, isolated environments only.*
+
+| Lab | Scope | Stack | Links |
+|:--|:--|:--|:--|
+| **AsyncRAT analysis** | Static, dynamic and automated analysis of a live sample: sandbox detonation (VirusTotal, ANY.RUN, Hybrid Analysis, MetaDefender), packed PE analysis, process hollowing and Startup-folder persistence confirmed. Full MITRE ATT&CK mapping and detection recommendations | `Detect-It-Easy` `FLOSS` `Process Hacker` `Process Monitor` | [Repo](https://github.com/maissahamdi047-sys/AsyncRAT) · [Demo](https://github.com/maissahamdi047-sys/AsyncRAT/releases/download/v1.1.2/analyse.dynamique.mp4) |
+| **OWASP Top 10 (2021), Juice Shop** | Assessment of each vulnerability class: attack vector, proof of exploitation, business impact and remediation | `Burp Suite` `Hashcat` `Kali Linux` | [Repo](https://github.com/maissahamdi047-sys/Juice_shop) · [Demo](https://github.com/maissahamdi047-sys/Juice_shop/releases/download/v1.5/Enregistrement.de.l.ecran.2026-03-10.060319.mp4) |
+| **Ransomware simulation** | Simulated attack chain (encryption, C2 server, decryption) built to study attacker mechanics for detection and response. ⚠️ Strictly academic | `Python` `Flask` `Cryptography` | [Demo](https://github.com/maissahamdi047-sys/Ransomware/releases/download/v1.0/Scenario.mp4) |
+| **Recon, biometric access control** | LBPH facial recognition, low-light detection, AES-256 encryption of stored images and database, LSB watermarking of access logs for tamper evidence, GDPR-aware design | `Python` `OpenCV` `Cryptography` `Tkinter` | [Repo](https://github.com/maissahamdi047-sys/Biometrics) |
+
+---
+
+## Development Projects
 
 <details>
-<summary><b>Development projects</b></summary>
+<summary><b>Show development projects</b></summary>
 
 <br/>
 
 | Project | Description | Stack | Links |
 |:--|:--|:--|:--|
-| **Dental Clinic Management** | Medical practice platform: patients, scheduling, invoicing, PDF reports and Stripe payments | Symfony, PHP, MySQL, Stripe, DomPDF | [Repo](https://github.com/maissahamdi047-sys/Dental-Clinic) · [Demo](https://github.com/maissahamdi047-sys/Dental-Clinic/releases/download/v1.2/Enregistrement.2026-06-18.212640.mp4) |
-| **Tunisco** | Tunisia tourism platform with interactive map and booking flow | HTML5, CSS3, JavaScript | [Screenshot](https://github.com/maissahamdi047-sys/TUNISCO/releases/download/v1.3/1777157875891.jpg) |
-| **Mars AI Assistant** | Multi-model chatbot (Groq, Gemini) with voice input and file upload | Python, Streamlit | [Repo](https://github.com/maissahamdi047-sys/chatbot) |
-| **Hangman Game** | Graphical Hangman game with a JavaFX interface | Java, JavaFX, Maven | [Repo](https://github.com/maissahamdi047-sys/Hangman_Game) |
+| **Dental Clinic Management** | Full-stack medical practice platform: patients, scheduling, invoicing, PDF reports, Stripe payments | `Symfony` `PHP` `MySQL` `Stripe` `DomPDF` | [Repo](https://github.com/maissahamdi047-sys/Dental-Clinic) · [Demo](https://github.com/maissahamdi047-sys/Dental-Clinic/releases/download/v1.2/Enregistrement.2026-06-18.212640.mp4) |
+| **Tunisco** | Tunisia tourism platform with an interactive map and booking flow | `HTML5` `CSS3` `JavaScript` | [Screenshot](https://github.com/maissahamdi047-sys/TUNISCO/releases/download/v1.3/1777157875891.jpg) |
+| **Mars AI Assistant** | Multi-model chatbot (Groq and Gemini) with voice input and file upload | `Python` `Streamlit` `Groq` `Gemini` | [Repo](https://github.com/maissahamdi047-sys/chatbot) · [Screenshot](https://github.com/maissahamdi047-sys/chatbot/releases/download/v1.4/1750979190287.jpg) |
+| **Hangman Game** | Graphical Hangman with a full JavaFX interface, packaged with Maven | `Java` `JavaFX` `Maven` | [Repo](https://github.com/maissahamdi047-sys/Hangman_Game) · [Screenshot](https://github.com/maissahamdi047-sys/Hangman_Game/releases/tag/v1.1.2/1782061350363.jpg) |
 
 </details>
 
@@ -124,30 +233,48 @@ AWS infrastructure for a small healthcare business, provisioned with Terraform f
 
 | Category | Technologies |
 |:--|:--|
-| **Languages** | Python, Java, PHP, JavaScript |
-| **Frameworks** | Spring Boot, Next.js, FastAPI, Flask, Symfony |
-| **DevOps & Cloud** | Docker, GitHub Actions, Terraform, AWS, Linux (Red Hat), Git |
-| **Pipeline security** | Semgrep, Gitleaks, Trivy, OWASP Dependency-Check |
-| **SOC / Blue Team** | Wazuh, Suricata, pfSense, TheHive, Shuffle, Wireshark |
-| **Networks** | Cisco IOS, GNS3, MPLS, OSPF, BGP, HSRP, VLAN, Zabbix |
-| **Databases & monitoring** | MySQL, PostgreSQL, Redis, Prometheus, Grafana |
-| **Offensive (lab)** | Kali Linux, Burp Suite, BloodHound, Impacket, Hashcat |
+| **Programming & Scripting** | <img src="https://skillicons.dev/icons?i=py,java,php,js&theme=dark" height="40" alt="Python, Java, PHP, JavaScript"/> |
+| **DevSecOps & CI/CD** | <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github&theme=dark" height="40" alt="Docker, GitHub Actions, Git, GitHub"/> <img src="https://github.com/semgrep.png?size=80" height="40" alt="Semgrep" title="Semgrep"/> <img src="https://github.com/gitleaks.png?size=80" height="40" alt="Gitleaks" title="Gitleaks"/> <img src="https://github.com/aquasecurity.png?size=80" height="40" alt="Trivy" title="Trivy"/> <img src="https://github.com/OWASP.png?size=80" height="40" alt="OWASP Dependency-Check" title="OWASP Dependency-Check"/> |
+| **SOC & Blue Team** | <img src="https://github.com/wazuh.png?size=80" height="40" alt="Wazuh" title="Wazuh"/> <img src="https://github.com/OISF.png?size=80" height="40" alt="Suricata" title="Suricata"/> <img src="https://github.com/pfsense.png?size=80" height="40" alt="pfSense" title="pfSense"/> <img src="https://github.com/TheHive-Project.png?size=80" height="40" alt="TheHive" title="TheHive"/> <img src="https://github.com/Shuffle.png?size=80" height="40" alt="Shuffle" title="Shuffle"/> <img src="https://github.com/wireshark.png?size=80" height="40" alt="Wireshark" title="Wireshark"/> |
+| **Cloud & Infrastructure as Code** | <img src="https://skillicons.dev/icons?i=terraform,aws,linux&theme=dark" height="40" alt="Terraform, AWS, Linux"/> |
+| **Network & Infrastructure Security** | <img src="https://github.com/cisco.png?size=80" height="40" alt="Cisco" title="Cisco IOS"/> <img src="https://github.com/GNS3.png?size=80" height="40" alt="GNS3" title="GNS3"/> `MPLS` `OSPF` `BGP` `HSRP` `VLAN` `AAA/RADIUS` `SNMPv3` |
+| **Offensive Security (labs)** | <img src="https://skillicons.dev/icons?i=kali&theme=dark" height="40" alt="Kali Linux"/> <img src="https://github.com/PortSwigger.png?size=80" height="40" alt="Burp Suite" title="Burp Suite"/> <img src="https://github.com/BloodHoundAD.png?size=80" height="40" alt="BloodHound" title="BloodHound"/> <img src="https://github.com/hashcat.png?size=80" height="40" alt="Hashcat" title="Hashcat"/> |
+| **Monitoring & High Availability** | <img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" height="40" alt="Prometheus, Grafana"/> <img src="https://github.com/zabbix.png?size=80" height="40" alt="Zabbix" title="Zabbix"/> <img src="https://github.com/haproxy.png?size=80" height="40" alt="HAProxy" title="HAProxy"/> |
+| **Databases & Development** | <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis,spring,nextjs,fastapi,flask,symfony&theme=dark" height="40" alt="MySQL, PostgreSQL, SQLite, Redis, Spring, Next.js, FastAPI, Flask, Symfony"/> |
 
 ---
 
-## Certifications in Progress
+## Certifications
+
+*In preparation. None obtained yet.*
 
 | Certification | Status |
 |:--|:--|
-| Red Hat Certified System Administrator (RHCSA) | In preparation |
-| AWS Certified Solutions Architect – Associate (SAA-C03) | In preparation |
+| RHCSA, Red Hat Certified System Administrator | In preparation |
+| AWS Certified Solutions Architect, Associate (SAA-C03) | In preparation |
 | ISO 27001 Foundation | In preparation |
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/c2185b/maissahamdi047-sys" alt="GitHub contribution graph" width="95%"/>
+
+</div>
 
 ---
 
 ## Contact
 
-I am looking for a **PFE internship (2026–2027)** in **DevSecOps, SOC / Blue Team or Network & Cloud Security**.
+I am looking for a **PFE internship (2026–2027)** in **DevSecOps, SOC / Blue Team, Network Security or Cloud Security**. If my work fits your team, I would be glad to talk.
 
-- LinkedIn: [maissa-hamdi-04a75a390](https://www.linkedin.com/in/maissa-hamdi-04a75a390)
-- Email: [maissahamdi047@gmail.com](mailto:maissahamdi047@gmail.com)
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-d46a9f?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maissa-hamdi-04a75a390)
+[![Email](https://img.shields.io/badge/Send_an_Email-c2185b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maissahamdi047@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c2185b,50:6a1b4d,100:1a0b2e&height=90&section=footer" width="100%" alt=""/>
+
+</div>
